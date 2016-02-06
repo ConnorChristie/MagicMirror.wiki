@@ -6,7 +6,7 @@ My suggestion is as follows:
 
 We define a few preset regions on the mirror in which we can load modules:
 
-![](http://i.imgur.com/mshIn9n.png)
+image::http://i.imgur.com/mshIn9n.png[regions]
 
 In the config, we can set which modules we would like to load:
 
