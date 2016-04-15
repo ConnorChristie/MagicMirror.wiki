@@ -1,0 +1,25 @@
+##Default modules:
+The following modules are installed by default.
+- [**Clock**](https://github.com/MichMich/MagicMirror/tree/v2-beta/modules/default/clock)
+- [**Calendar**](https://github.com/MichMich/MagicMirror/tree/v2-beta/modules/default/calendar)
+- [**Current Weather**](https://github.com/MichMich/MagicMirror/tree/v2-beta/modules/default/currentweather)
+- [**Weather Forecast**](https://github.com/MichMich/MagicMirror/tree/v2-beta/modules/default/weatherforecast)
+- [**News Feed**](https://github.com/MichMich/MagicMirror/tree/v2-beta/modules/default/newsfeed)
+- [**Compliments**](https://github.com/MichMich/MagicMirror/tree/v2-beta/modules/default/compliments)
+- [**Hello World**](https://github.com/MichMich/MagicMirror/tree/v2-beta/modules/default/helloworld)
+- [**Alert**](https://github.com/MichMich/MagicMirror/tree/v2-beta/modules/default/alert)
+
+##3rd party modules:
+The following modules are created by their respective authors:
+
+- **[MMM-FRITZ-Box-Callmonitor by PaViRo](https://github.com/paviro/MMM-FRITZ-Box-Callmonitor)** <br> FRITZ!Box Callmonitor (Display an alert when someone is calling ...)
+
+- **[MMM-Facial-Recognition by PaViRo](https://github.com/paviro/MMM-Facial-Recognition)** <br> Facial recognition and module swapping based on the current user ...
+
+- **[MMM-Wunderlist by PaViRo](https://github.com/paviro/MMM-Wunderlist)** <br> Displays your Wunderlist todos on your mirror ...
+ 
+- **[MMM-wordnik by Vendittelli](https://github.com/SVendittelli/MMM-wordnik)** <br> Get the word of the day, its definition, and origin ...
+
+- **[MMM-SystemTemperature by MichMich](https://github.com/MichMich/mmm-systemtemperature)** <br> Display your Raspberry Pi's processor temperature on your MagicMirror.
+
+- **[MMM-Netatmo by CFenner](https://github.com/CFenner/MagicMirror-Netatmo-Module)** <br> Display your Netatmo in/outdoor weather station data on your MagicMirror.
