@@ -56,6 +56,10 @@ With your MagicMirror running via PM2, you have some handy tools at hand:
 ````
 pm2 restart mm
 ````
+#### Stopping your MagicMirror
+````
+pm2 stop mm
+````
 #### Show the MagicMirror logs
 ````
 pm2 logs mm
