@@ -40,5 +40,7 @@ The following modules are created by their respective authors:
 
 - **[MMM-Windfinder by CFenner](https://github.com/CFenner/MagicMirror-Windfinder-Module)** <br> Display the wind forecast for a location, important for surfers & sailors.
 
+- **[MMM-Scrobbler by PtrBld](https://github.com/PtrBld/MMM-Scrobbler)** <br> Display the current playing song from Spotify, ITunes and Co.
+
 ## Create your own module
 If you want to build your own modules, check out the [MagicMirror² Module Development Documentation](https://github.com/MichMich/MagicMirror/tree/v2-beta/modules)
