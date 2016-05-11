@@ -57,7 +57,7 @@ sudo nano /etc/network/interfaces
 
 Add the following line under the _wlan0_ section
 ```shell
-wireless-power=off
+wireless-power off
 ```
 
 Reboot your PI
