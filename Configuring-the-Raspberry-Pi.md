@@ -8,7 +8,6 @@ Add the following line:
 display_rotate=1
 ````
 sudo reboot
-````
 
 ##Autohiding the Mouse Cursor
 Install _unclutter_: 
