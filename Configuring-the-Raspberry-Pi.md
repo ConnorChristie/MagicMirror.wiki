@@ -7,7 +7,7 @@ Add the following line:
 ````
 display_rotate=1
 ````
-Then Reboot the pi:
+Then reboot the pi:
 ````
 sudo reboot
 ````
