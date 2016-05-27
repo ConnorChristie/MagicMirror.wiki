@@ -19,7 +19,7 @@ sudo apt-get install unclutter
 ````
 __version 1 only__
 ##Disabling the screensaver
-_(Please note, you will need the x``-server-utils package installed.)_
+_(Please note, you will need the x11-server-utils package installed.)_
 
 edit _/etc/xdg/lxsession/LXDE-pi/autostart_:
 ````
