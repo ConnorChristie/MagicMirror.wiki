@@ -1,4 +1,4 @@
-##Rotating the screen and hide the color cube
+##Rotating the screen and hide Rainbow colored cube
 edit _/boot/config.txt_:
 ````
 sudo nano /boot/config.txt
