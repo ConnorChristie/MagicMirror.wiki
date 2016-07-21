@@ -1,1 +1,2 @@
-... hopefully a FAQ soon! ...
+### Which Raspberry Pi versions are supported?
+Currently, MagicMirror² supports the Raspberry Pi 2 and Raspberry Pi 3. For a Raspberry Pi 1, you can run MagicMirror² in `serveronly` mode. For more information, please follow the instructions on the [setup page](https://github.com/MichMich/MagicMirror/#server-only).
