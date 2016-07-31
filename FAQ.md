@@ -9,4 +9,4 @@ A: Perform the following command on your command line:
 `cd ~/MagicMirror && git pull`
 
 ### Q: I'm having problems with my config.js bun can't find the issue ...
-A: Past your config into http://jshint.com and you'll probably find out soon!
+A: Paste your config into http://jshint.com and you'll probably find out soon!
