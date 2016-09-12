@@ -8,5 +8,5 @@ A: Currently, MagicMirror² supports the Raspberry Pi 2 and Raspberry Pi 3. For 
 A: Perform the following command on your command line:
 `cd ~/MagicMirror && git pull`
 
-### Q: I'm having problems with my config.js bun can't find the issue ...
+### Q: I'm having problems with my config.js but can't find the issue ...
 A: Paste your config into http://jshint.com and you'll probably find out soon!
