@@ -188,6 +188,8 @@ The following modules are created by their respective authors:
 
 - **[MMM-Voice-Control by dr4ke616](https://github.com/dr4ke616/MMM-Voice-Control)** <br> Voice control based on annyang.
 
+- **[MMM-WatchDog by MichMich](https://github.com/MichMich/MMM-WatchDog)** <br> Keeps an eye on your UI and quits app in case the UI crashes. If you combine this with the PM2 process manager, MM2 will automaticly restart after a UI failure.
+
 - **[MMM-weatherchart by paphko](https://github.com/paphko/mmm-weatherchart)** <br> Display a weather diagram provided by yr.no.
 
 - **[MMM-WienerLinien by fewieden](https://github.com/fewieden/MMM-WienerLinien)** <br> Display Public Transport timetable of Vienna/Austria.
@@ -201,6 +203,7 @@ The following modules are created by their respective authors:
 - **[MMM-WunderGround by RedNax67](https://github.com/RedNax67/MMM-WunderGround)** <br> Display weather based on wunderground API.
 
 - **[MMM-Wunderlist by PaViRo](https://github.com/paviro/MMM-Wunderlist)** <br> Displays your Wunderlist todos on your mirror ...
+
 
 
 ## Create your own module
