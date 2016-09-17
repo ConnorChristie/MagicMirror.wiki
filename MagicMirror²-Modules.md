@@ -38,6 +38,8 @@ The following modules are created by their respective authors:
 
 - **[MMM-AirQuality by CFenner](https://github.com/CFenner/MagicMirror-AirQuality-Module)** <br> Display the air quality index a for a certain location.
 
+- **[MMM-bitcoin by valmassoi](https://github.com/valmassoi/MMM-bitcoin)** <br> Display bitcoin ticker price.
+
 - **[MMM-Button by PtrBld](https://github.com/ptrbld/MMM-Button)** <br> Use a button to hide or show different modules via a broadcast message.
 
 - **[calendar_monthly by KirAsh4](https://github.com/KirAsh4/calendar_monthly/)** <br> Display a compact monthly calendar view.
