@@ -170,6 +170,8 @@ The following modules are created by their respective authors:
 
 - **[MMM-syslog by paviro](https://github.com/paviro/MMM-syslog)** <br> API for sending notifications to your mirror.
 
+- **[MMM-SystemStats by BenRoe](https://github.com/BenRoe/MMM-SystemStats) <br> Shows Raspberry Pi system stats like CPU temperature, free Ram and System load
+
 - **[MMM-SystemTemperature by MichMich](https://github.com/MichMich/mmm-systemtemperature)** <br> Display your Raspberry Pi's processor temperature on your MagicMirror.
 
 - **[MMM-Todoist by CBrooker](https://github.com/cbrooker/MMM-Todoist)** <br> Displays your todos from Todoist on  your MagicMirror.
