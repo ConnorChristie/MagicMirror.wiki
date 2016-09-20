@@ -47,7 +47,7 @@ cd ~/MagicMirror`
 
 ## Duplicate config/config.js.sample to config/config.js.
 
-`cp /config/config.js.sample /config/config.js`
+`cp config/config.js.sample config/config.js`
 
 ## Go back to root:
 
