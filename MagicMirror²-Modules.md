@@ -58,6 +58,8 @@ The following modules are created by their respective authors:
 
 - **[MMM-Facial-Recognition by PaViRo](https://github.com/paviro/MMM-Facial-Recognition)** <br> Facial recognition and module swapping based on the current user ...
 
+- **[MMM-FHEM by BenRoe](https://github.com/BenRoe/MMM-FHEM)** <br> Display Readings/Values from your FHEM device like temperature or humidity.
+
 - **[MMM-fitbit by SVendittelli](https://github.com/SVendittelli/MMM-fitbit)** <br> Display your Fitbit statistics.
 
 - **[MMM-Flickr by kapsolas](http://bit.ly/MMM-Flickr)** <br> A module to load last 20 images posted to user's Flickr photostream to mirror and animate them; with the need of an API_KEY
