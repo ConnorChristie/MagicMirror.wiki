@@ -146,6 +146,8 @@ The following modules are created by their respective authors:
 
 - **[random_quotes by KirAsh4](https://github.com/KirAsh4/random_quotes/)** <br> Display random quotes from brainyquote.
 
+- **[MMM-Remote-Control](https://github.com/Jopyth/MMM-Remote-Control)** <br> Cleanly shutdown (or reboot) your mirror or edit shown modules of your mirror from a simple website, i.e. from your smartphone.
+
 - **[DWD-RealtimeIrishRail by archerydwd](https://github.com/archerydwd/DWD-RealtimeIrishRail)** <br> Display Realtime Irish Rail data for a targeted station.
 
 - **[MMM-Rest by Tuxdiver](https://github.com/Tuxdiver/MMM-Rest)** <br> Fetching REST data and display them on the mirror.
