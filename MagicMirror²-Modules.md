@@ -102,7 +102,7 @@ The following modules are created by their respective authors:
 
 - **[MMM-meteoblueCurrent by Bangee44](https://github.com/Bangee44/MMM-meteoblueCurrent)** <br> Display current weather based on the Meteoblue.com API.
 
-- **[MMM-ModuleScheduler by ianperrin](https://github.com/ianperrin/MMM-ModuleScheduler)** <br> Control when other modules are shown or hidden.
+- **[MMM-ModuleScheduler by ianperrin](https://github.com/ianperrin/MMM-ModuleScheduler)** <br> Create schedules to control when other modules are show, hidden or dimmed and to send notifications.
 
 - **[motiondetector by alexyak](https://github.com/alexyak/motiondetector)** <br> Camera based motion detector.
 
