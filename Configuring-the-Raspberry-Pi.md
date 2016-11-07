@@ -22,7 +22,7 @@ __version 1 only__
 ##Disabling the screensaver
 _(Please note, you will need the x11-xserver-utils package installed.)_
 
-edit _/etc/xdg/lxsession/LXDE-pi/autostart_:
+edit ~/.config/lxsession/LXDE-pi/autostart:
 ````
 sudo nano ~/.config/lxsession/LXDE-pi/autostart
 ````
