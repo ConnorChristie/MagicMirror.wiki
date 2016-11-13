@@ -36,12 +36,9 @@ To install 3rd party or your own custom modules just follow these steps:
 ##3rd party modules:
 The following modules are created by their respective authors:
 
-- **[MMM-Ruter by CatoAntonsen](https://github.com/CatoAntonsen/MMM-Ruter)** <br> Display public transport information for Oslo and Akershus in Norway
 - **[MMM-AirQuality by CFenner](https://github.com/CFenner/MagicMirror-AirQuality-Module)** <br> Display the air quality index a for a certain location.
 
 - **[MMM-Alexa by sakirtemel](https://github.com/sakirtemel/MMM-alexa)** <br> Amazon Alexa integration with using Javascript only.
-
-- **[MMM-Hue by MitchSS](https://github.com/MitchSS/MMM-Hue)** <br> Display the status of groups or lights in your Philips Hue setup.
 
 - **[MMM-bitcoin by valmassoi](https://github.com/valmassoi/MMM-bitcoin)** <br> Display bitcoin ticker price.
 
@@ -87,6 +84,8 @@ The following modules are created by their respective authors:
 
 - **[MMM-HTTPRequestDisplay by Eunanibus](https://github.com/Eunanibus/MMM-HTTPRequestDisplay)** <br> Display XML data from a HTTP response.
 
+- **[MMM-Hue by MitchSS](https://github.com/MitchSS/MMM-Hue)** <br> Display the status of groups or lights in your Philips Hue setup.
+
 - **[MMM-iCloud-Client by Bitte-ein-Bit](https://github.com/bitte-ein-bit/MMM-iCloud-Client)** <br> Load iCloud addressbook and provide birthday iCal feed for calendar module and addressbook for [MMM-FRITZ-Box-Callmonitor](https://github.com/paviro/MMM-FRITZ-Box-Callmonitor).
 
 - **[iFrame by desertblade](https://github.com/desertblade/iFrame)** <br> A simple way to add an iFrame of any web content to your MagicMirror.
@@ -120,8 +119,6 @@ The following modules are created by their respective authors:
 - **[MMM-Netatmo by CFenner](https://github.com/CFenner/MagicMirror-Netatmo-Module)** <br> Display your Netatmo in/outdoor weather station data on your MagicMirror.
 
 - **[MMM-NetworkScanner by ianperrin](https://github.com/ianperrin/MMM-NetworkScanner)** <br> Display the status of devices on the network based on their MAC address
-
-- **[MMM-Netatmo by CFenner](https://github.com/CFenner/MagicMirror-Netatmo-Module)** <br> Display your Netatmo in/outdoor weather station data on your MagicMirror.
 
 - **[MMM-nextbike by yo-less](https://github.com/yo-less/MMM-nextbike)** <br> Station monitor for the nextbike bike-sharing network.
 
@@ -160,6 +157,8 @@ The following modules are created by their respective authors:
 - **[DWD-RealtimeIrishRail by archerydwd](https://github.com/archerydwd/DWD-RealtimeIrishRail)** <br> Display Realtime Irish Rail data for a targeted station.
 
 - **[MMM-Rest by Tuxdiver](https://github.com/Tuxdiver/MMM-Rest)** <br> Fetching REST data and display them on the mirror.
+
+- **[MMM-Ruter by CatoAntonsen](https://github.com/CatoAntonsen/MMM-Ruter)** <br> Display public transport information for Oslo and Akershus in Norway
 
 - **[MMM-ScottishPremierLeague by fewieden](https://github.com/fewieden/MMM-ScottishPremierLeague)** <br> Display scottish premiere league standings.
 
