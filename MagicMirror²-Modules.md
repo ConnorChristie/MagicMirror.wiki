@@ -54,6 +54,8 @@ The following modules are created by their respective authors:
 
 - **[DailyXKCD by Blastitt](https://github.com/Blastitt/DailyXKCD)** <br> Displays the daily XKCD web comic.
 
+- **[MMM-DWD-WarnWeather by LukeSkywalker92](https://github.com/LukeSkywalker92/MMM-DWD-WarnWeather)** <br> Displays weather warnings for Germany.
+
 - **[email-mirror by ronny3050](https://github.com/ronny3050/email-mirror)** <br> Display incoming emails.
 
 - **[MMM-FAA-Delay by nigel-daniels](https://github.com/nigel-daniels/MMM-FAA-Delay)** <br> Display information published by the FAA on delays and weather conditions at some US airports.
@@ -75,6 +77,8 @@ The following modules are created by their respective authors:
 - **[MMM-FRITZ-Box-Callmonitor by PaViRo](https://github.com/paviro/MMM-FRITZ-Box-Callmonitor)** <br> FRITZ!Box Callmonitor (Display an alert when someone is calling and offers a call history...)
 
 - **[MMM-Fuel by fewieden](https://github.com/fewieden/MMM-Fuel)** <br> Display Gas Station prices.
+
+- **[MMM-Globe by LukeSkywalker92](https://github.com/LukeSkywalker92/MMM-Globe)** <br> Displays live image of our planet.
 
 - **[MMM-GPSWeather by mochman](https://github.com/mochman/MMM-GPSWeather)** <br> Display weather from a self-updated GPS Location.
 
