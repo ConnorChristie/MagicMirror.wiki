@@ -144,6 +144,8 @@ The following modules are created by their respective authors:
 
 - **[MMM-OpenTherm by RedNax67](https://github.com/RedNax67/MMM-OpenTherm)** <br> Display information from your OpenTherm gateway.
 
+- **[MMM-pihole-stats by SheyaBernstein](https://github.com/sheyabernstein/MMM-pihole-stats)** <br> Display stats from Pi-Hole DNS ad blocking.
+
 - **[phone-notification-mirror by ronny3050](https://github.com/ronny3050/phone-notification-mirror)** <br> Displays and alerts mirror users on new phone notifications.
 
 - **[MMM-Ping by CFenner](https://github.com/CFenner/MagicMirror-Ping-Module)** <br> Display the mirrors connection status.
@@ -177,6 +179,8 @@ The following modules are created by their respective authors:
 - **[MMM-ScottishPremierLeague by fewieden](https://github.com/fewieden/MMM-ScottishPremierLeague)** <br> Display scottish premiere league standings.
 
 - **[MMM-Scrobbler by PtrBld](https://github.com/PtrBld/MMM-Scrobbler)** <br> Display the current playing song from Spotify, ITunes and Co.
+
+- **[MMM-shabbat by SheyaBernstein](https://github.com/sheyabernstein/MMM-shabbat)** <br> Display shabbat times for the current week and optionally hide all modules.
 
 - **[MMM-ShipmentTracking by fewieden](https://github.com/fewieden/MMM-ShipmentTracking)** <br> Display your shipment tracking status.
 
