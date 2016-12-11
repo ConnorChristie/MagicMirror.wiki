@@ -188,6 +188,8 @@ The following modules are created by their respective authors:
 
 - **[MMM-soccer by fewieden](https://github.com/fewieden/MMM-soccer)** <br> A module that displays standings from European Soccer (Football) leagues.
 
+- **[MMM-SoccerLiveScore by LukeSkywalker92](https://github.com/LukeSkywalker92/MMM-SoccerLiveScore)** <br> A module that displays live scores of your favorite soccer leagues/competitions.
+
 - **[MMM-Sonos by CFenner](https://github.com/CFenner/MagicMirror-Sonos-Module)** <br> Display the currently playing track of your Sonos system.
 
 - **[MMM-SpotifyConnectUI by CatoAntonsen](https://github.com/CatoAntonsen/MMM-SpotifyConnectUI)** <br> Display information from Spotify Connect e.g. cover, artist and track information.
