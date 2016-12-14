@@ -174,6 +174,8 @@ The following modules are created by their respective authors:
 
 - **[MMM-RNV by yawns](https://github.com/yawnsde/MMM-RNV)** <br> Monitor a given station in the RNV traffic network
 
+- **[MMM-RSS-FEED by taolanoz](https://github.com/Taolanoz/MMM-RSS-FEED)** <br>  Display any RSS feed
+
 - **[MMM-Ruter by CatoAntonsen](https://github.com/CatoAntonsen/MMM-Ruter)** <br> Display public transport information for Oslo and Akershus in Norway
 
 - **[MMM-ScottishPremierLeague by fewieden](https://github.com/fewieden/MMM-ScottishPremierLeague)** <br> Display scottish premiere league standings.
