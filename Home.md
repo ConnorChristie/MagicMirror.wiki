@@ -88,6 +88,8 @@ The following modules are created by their respective authors:
 
 - **[MMM-HH-LocalTransport by georg90](https://github.com/georg90/MMM-HH-LocalTransport)** <br> Display local transport in Hamburg/Germany.
 
+- **[MMM-iHaveBeenThere by basti0001](https://github.com/basti0001/MMM-iHaveBeenThere)** <br> Draw a map where you have been in the world.
+
 - **[mm-hide-all by masters1222](https://github.com/masters1222/mm-hide-all)** <br> Hide all modules on your screen.
 
 - **[MMM-HTTPRequestDisplay by Eunanibus](https://github.com/Eunanibus/MMM-HTTPRequestDisplay)** <br> Display XML data from a HTTP response.
