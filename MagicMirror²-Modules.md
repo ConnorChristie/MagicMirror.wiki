@@ -256,11 +256,7 @@ The following modules are created by their respective authors:
 
 - **[MMM-Wunderlist by PaViRo](https://github.com/paviro/MMM-Wunderlist)** <br> Displays your Wunderlist todos on your mirror ...
 
-
-
-
-
-
+- **[MMM-SimpleLogo by PaViRo](https://github.com/frdteknikelektro/MMM-SimpleLogo)** <br> Simply displays logo with local image file path or url.
 
 ## Create your own module
 If you want to build your own modules, check out the [MagicMirror² Module Development Documentation](https://github.com/MichMich/MagicMirror/tree/develop/modules)
