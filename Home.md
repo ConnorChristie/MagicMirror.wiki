@@ -84,6 +84,8 @@ The following modules are created by their respective authors:
 
 - **[MMM-Globe by LukeSkywalker92](https://github.com/LukeSkywalker92/MMM-Globe)** <br> Displays live image of our planet.
 
+- **[MMM-googlemaps by sp4ceman](https://github.com/sp4ceman/MMM-googlemaps)** <br> Display an embedded google map between an origin and destination
+
 - **[MMM-GPSWeather by mochman](https://github.com/mochman/MMM-GPSWeather)** <br> Display weather from a self-updated GPS Location.
 
 - **[MMM-HH-LocalTransport by georg90](https://github.com/georg90/MMM-HH-LocalTransport)** <br> Display local transport in Hamburg/Germany.
