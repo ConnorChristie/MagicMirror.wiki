@@ -164,7 +164,7 @@ The following modules are created by their respective authors:
 
 - **[MMM-Podcast by PtrBld](https://github.com/ptrbld/MMM-Podcast)** <br> This module can show/hide a video downloaded from a Podcast or a private server (needs static file path). At the moment you can only display the video by clicking a button (use the MMM-Button module).
 
-- **[MMM-PublicTransportBerlin by deg0nz](https://github.com/deg0nz/MMM-PublicTransportBerlin)** <br> Display departures for public transport in Berlin and Brandenburg (Covers VBB Area).
+- **[MMM-PublicTransportBerlin by deg0nz](https://github.com/deg0nz/MMM-PublicTransportBerlin)** <br> Display departures for public transport in Berlin and Brandenburg (Covers VBB and BVG Area).
 
 - **[MMM-RandomPhoto by diego-vieira](https://github.com/diego-vieira/MMM-RandomPhoto)** <br> A module that will load a random photo from an URL.
 
