@@ -38,7 +38,9 @@ The following modules are created by their respective authors:
 
 - **[MMM-Advent by Jopyth](https://github.com/Jopyth/MMM-Advent)** <br> Display a candle burning down towards a specific date (e.g. an advent candle).
 
-- **[MMM-AirQuality by CFenner](https://github.com/CFenner/MagicMirror-AirQuality-Module)** <br> Display the air quality index a for a certain location.
+- **[MMM-Admin-Interface by ItayXD](https://github.com/ItayXD/MMM-Admin-Interface)** <br> Display a candle burning down towards a specific date (e.g. an advent candle).
+
+- **[MMM-AirQuality by CFenner](https://github.com/CFenner/MagicMirror-AirQuality-Module)** <br> An interface to manage the magic mirror.
 
 - **[MMM-Alexa by sakirtemel](https://github.com/sakirtemel/MMM-alexa)** <br> Amazon Alexa integration with using Javascript only.
 
