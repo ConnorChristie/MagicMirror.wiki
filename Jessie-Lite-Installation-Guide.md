@@ -1,4 +1,4 @@
-#  MagicMirror 2 install on a clean Rasbian Jessie Lite installation
+#  MagicMirror 2 install on a clean Raspbian Jessie Lite installation
 
 ## First Update your Linux:
 
