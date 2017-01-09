@@ -94,7 +94,7 @@ The following modules are created by their respective authors:
 
 - **[mm-hide-all by masters1222](https://github.com/masters1222/mm-hide-all)** <br> Hide all modules on your screen.
 
--- **[MMM-horoscope](https://github.com/morozgrafix/MMM-horoscope)** <br> Displays Daily Horoscope.
+- **[MMM-horoscope](https://github.com/morozgrafix/MMM-horoscope)** <br> Displays Daily Horoscope.
 
 - **[MMM-HTTPRequestDisplay by Eunanibus](https://github.com/Eunanibus/MMM-HTTPRequestDisplay)** <br> Display XML data from a HTTP response.
 
