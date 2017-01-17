@@ -266,7 +266,7 @@ The following modules are created by their respective authors:
 
 - **[MMM-Paris-RATP-PG by da4throux](https://github.com/da4throux/MMM-Paris-RATP-PG)** <br> time to the next train & buses leaving a list stations for Paris (RATP)
 
-- **[MMM-TwitterTrendsByPlace by AdamMoses-GitHubda4throux](https://github.com/AdamMoses-GitHub/MMM-TwitterTrendsByPlace)** <br> Displays the Twitter Trending Topics for a given place or city, as well as showing the tweet volume for each topic.
+- **[MMM-TwitterTrendsByPlace by AdamMoses-GitHub](https://github.com/AdamMoses-GitHub/MMM-TwitterTrendsByPlace)** <br> Displays the Twitter Trending Topics for a given place or city, as well as showing the tweet volume for each topic.
 
 ## Create your own module
 If you want to build your own modules, check out the [MagicMirror² Module Development Documentation](https://github.com/MichMich/MagicMirror/tree/develop/modules)
