@@ -92,6 +92,7 @@ Create the start script:
 Add the following lines:
 
 `cd ~/MagicMirror`
+
 `DISPLAY=:0 npm start`
 
 Save and close, using the commands CTRL-O and CTRL-X.
