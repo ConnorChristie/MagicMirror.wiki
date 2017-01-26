@@ -6,7 +6,9 @@
 
 `sudo apt-get upgrade`
 
-## Install LXDE-gui and lightdm:
+## Install Xserver, LXDE-gui and lightdm:
+
+`sudo apt-get install xinit xserver-xorg`
 
 `sudo apt-get install lxde-core`
 
