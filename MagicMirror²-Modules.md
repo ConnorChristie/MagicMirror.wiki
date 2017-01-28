@@ -48,6 +48,8 @@ The following modules are created by their respective authors:
 
 - **[MMM-Button by PtrBld](https://github.com/ptrbld/MMM-Button)** <br> Use a button to hide or show different modules via a broadcast message.
 
+- **[MMM-Buttons by Jopyth](https://github.com/Jopyth/MMM-Buttons)** <br> Connect multiple buttons to send notifications to other modules.
+
 - **[calendar_monthly by KirAsh4](https://github.com/KirAsh4/calendar_monthly/)** <br> Display a compact monthly calendar view.
 
 - **[MMM-Callmonitor-Current-Call by PaViRo](https://github.com/paviro/MMM-Callmonitor-Current-Call)** <br> Extension for [MMM-FRITZ-Box-Callmonitor](https://github.com/paviro/MMM-FRITZ-Box-Callmonitor) (Displays the currently active call)
