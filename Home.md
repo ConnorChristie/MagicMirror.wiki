@@ -220,6 +220,8 @@ The following modules are created by their respective authors:
 
 - **[MMM-SystemTemperature by MichMich](https://github.com/MichMich/mmm-systemtemperature)** <br> Display your Raspberry Pi's processor temperature on your MagicMirror.
 
+- **[MMM-temperature by bAstimc](https://github.com/bAstimc/MMM-temperature)** <br> Display your room temperature from your connected DS18B20 Temperature Sensor.
+
 - **[MMM-Todoist by CBrooker](https://github.com/cbrooker/MMM-Todoist)** <br> Displays your todos from Todoist on  your MagicMirror.
 
 - **[MMM-Toon by MichMich](https://github.com/MichMich/MMM-Toon)** <br> A Magic Mirror Module for the Toon Thermostat.
