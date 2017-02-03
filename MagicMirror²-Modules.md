@@ -274,5 +274,8 @@ The following modules are created by their respective authors:
 
 - **[MMM-TwitterTrendsByPlace by AdamMoses-GitHub](https://github.com/AdamMoses-GitHub/MMM-TwitterTrendsByPlace)** <br> Displays the Twitter Trending Topics for a given place or city, as well as showing the tweet volume for each topic.
 
+- **[MMM-DCMetroTrainTimes
+ by AdamMoses-GitHub](https://github.com/AdamMoses-GitHub/MMM-DCMetroTrainTimes)** <br> Displays the arrival time of trains to any station in the Washington DC subway metro system (WMATA) as well as incidents reported for any of the line colors.
+
 ## Create your own module
 If you want to build your own modules, check out the [MagicMirror² Module Development Documentation](https://github.com/MichMich/MagicMirror/tree/develop/modules)
