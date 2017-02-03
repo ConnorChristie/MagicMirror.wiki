@@ -126,7 +126,7 @@ The following modules are created by their respective authors:
 
 - **[MMM-meteoblueCurrent by Bangee44](https://github.com/Bangee44/MMM-meteoblueCurrent)** <br> Display current weather based on the Meteoblue.com API.
 
-- **[MMM-MirrorMirrorOnTheWall by joanaz](https://github.com/joanaz/MMM-MirrorMirrorOnTheWall)** <br> Alexa voice control to show/hide modules and display text/images on the mirror.
+- **[MMM-MirrorMirrorOnTheWall by joanaz](https://github.com/joanaz/MMM-MirrorMirrorOnTheWall)** <br> Alexa voice control to show/hide modules, search for images or Youtube video, and display them with the search term on the mirror.
 
 - **[MMM-ModuleScheduler by ianperrin](https://github.com/ianperrin/MMM-ModuleScheduler)** <br> Create schedules to control when other modules are shown, hidden or dimmed and to send notifications to other modules.
 
