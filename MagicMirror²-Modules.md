@@ -122,6 +122,8 @@ The following modules are created by their respective authors:
 
 - **[MMM-KVV by yo-less](https://github.com/yo-less/MMM-KVV)** <br> Station monitor for the Karlsruhe/Germany local transport (KVV) bus, tram and train system.
 
+- **[MMM-DVB by skastenholz](https://github.com/skastenholz/MMM-DVB)** <br> Station monitor for the Dresden/Germany local transport (DVB) bus, tram and train system.
+
 - **[MMM-LocalTransport by CFenner](https://github.com/CFenner/MagicMirror-LocalTransport-Module)** <br> Display the next public transport connections for a certain route.
 
 - **[MMM-meteoblueCurrent by Bangee44](https://github.com/Bangee44/MMM-meteoblueCurrent)** <br> Display current weather based on the Meteoblue.com API.
