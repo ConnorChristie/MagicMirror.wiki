@@ -224,11 +224,17 @@ The following modules are created by their respective authors:
 
 - **[MMM-swisstransport by Bangee44](https://github.com/Bangee44/MMM-swisstransport)** <br> Display train departures from your favourit trainstation.
 
+- **[MMM-synology-ds by Thlb](https://github.com/Thlb/MMM-synology-ds)** <br> Display Synology Download Station tasks on your MagicMirror.
+
 - **[MMM-syslog by paviro](https://github.com/paviro/MMM-syslog)** <br> API for sending notifications to your mirror.
 
 - **[MMM-SystemStats by BenRoe](https://github.com/BenRoe/MMM-SystemStats)** <br> Shows Raspberry Pi system stats like CPU temperature, free Ram and System load
 
 - **[MMM-SystemTemperature by MichMich](https://github.com/MichMich/mmm-systemtemperature)** <br> Display your Raspberry Pi's processor temperature on your MagicMirror.
+
+- **[MMM-teamspeak3 by Thlb](https://github.com/Thlb/MMM-teamspeak3)** <br> Display client list of a Teamspeak3 server on your MagicMirror.
+
+- **[MMM-temp-ds18b20 by Thlb](https://github.com/Thlb/MMM-temp-ds18b20)** <br> Display DS18B20 sensor's temperature on your MagicMirror.
 
 - **[MMM-Todoist by CBrooker](https://github.com/cbrooker/MMM-Todoist)** <br> Displays your todos from Todoist on  your MagicMirror.
 
