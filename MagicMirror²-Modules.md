@@ -285,5 +285,8 @@ The following modules are created by their respective authors:
 - **[MMM-DCMetroTrainTimes
  by AdamMoses-GitHub](https://github.com/AdamMoses-GitHub/MMM-DCMetroTrainTimes)** <br> Displays the arrival time of trains to any station in the Washington DC subway metro system (WMATA) as well as incidents reported for any of the line colors.
 
+- **[MMM-TweetsByTimelineOrList
+ by AdamMoses-GitHub](https://github.com/AdamMoses-GitHub/MMM-TweetsByTimelineOrList)** <br> Displays tweets a few at a time from a user's home timeline or list.
+
 ## Create your own module
 If you want to build your own modules, check out the [MagicMirror² Module Development Documentation](https://github.com/MichMich/MagicMirror/tree/develop/modules)
