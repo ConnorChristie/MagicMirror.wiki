@@ -117,7 +117,7 @@ You are now ready to the MagicMirror using this script using PM2.
 
 Go to LXDE-autostart config:
 
-`sudo nano /etc/xdg/lxsession/LXDE/autostart`
+`sudo nano /etc/xdg/lxsession/LXDE/autostart` 
 
 add the following lines:
 
@@ -138,5 +138,7 @@ add the following lines:
 ## Reboot the raspberry pi:
 
 `sudo reboot`
+
+## If the screensaver doesn't disable, try with the file /home/pi/.config/lxsession/LXDE/autostart instead of /etc/xdg/lxsession/LXDE/autostart and reboot after modifications
 
 ## Finish and see the magic!
