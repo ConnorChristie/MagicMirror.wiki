@@ -139,6 +139,8 @@ add the following lines:
 
 `sudo reboot`
 
-EDIT : If the screensaver doesn't disable, try with the file /home/pi/.config/lxsession/LXDE/autostart instead of /etc/xdg/lxsession/LXDE/autostart and reboot after modifications
+EDIT : If the screensaver doesn't disable, try with the file 
+
+`/home/pi/.config/lxsession/LXDE/autostart` instead of `/etc/xdg/lxsession/LXDE/autostart` and reboot after modifications
 
 ## Finish and see the magic!
