@@ -66,6 +66,8 @@ The following modules are created by their respective authors:
 
 - **[MMM-dht22 by nebulx29](https://github.com/nebulx29/MMM-dht22)** <br> displays temperature/humidity readings from DHT22 sensor connected via GPIOs
 
+- **[MMM-DHT by bernardpletikosa](https://github.com/bernardpletikosa/MMM-DHT-Sensor)** <br> displays temperature/humidity readings from DHT11 sensor
+
 - **[MMM-DWD-WarnWeather by LukeSkywalker92](https://github.com/LukeSkywalker92/MMM-DWD-WarnWeather)** <br> Displays weather warnings for Germany.
 
 - **[email-mirror by ronny3050](https://github.com/ronny3050/email-mirror)** <br> Display incoming emails.
