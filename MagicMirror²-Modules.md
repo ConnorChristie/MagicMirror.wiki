@@ -292,5 +292,8 @@ The following modules are created by their respective authors:
 - **[MMM-TweetsByTimelineOrList
  by AdamMoses-GitHub](https://github.com/AdamMoses-GitHub/MMM-TweetsByTimelineOrList)** <br> Displays tweets a few at a time from a user's home timeline or list.
 
+- **[MMM-RandomQuranAyah
+ by Slamet PS](https://github.com/slametps/MMM-RandomQuranAyah)** <br> Display ayah/verse of Qur'an randomly.
+
 ## Create your own module
 If you want to build your own modules, check out the [MagicMirror² Module Development Documentation](https://github.com/MichMich/MagicMirror/tree/develop/modules)
