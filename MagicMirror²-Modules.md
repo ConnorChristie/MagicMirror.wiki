@@ -154,6 +154,8 @@ The following modules are created by their respective authors:
 
 - **[MMM-NFL by fewieden](https://github.com/fewieden/MMM-NFL)** <br> Display scores of National Football League.
 
+- **[MMM-NoteTaker by joanaz](https://github.com/joanaz/MMM-NoteTaker)** <br> Display your notes stored by Alexa skill [Note Taker](https://github.com/joanaz/AS-NoteTaker).
+
 - **[MMM-nstreinen by qistoph](https://github.com/qistoph/MMM-nstreinen)** <br> Shows informantion on trains departuring a configurable Dutch trainstation.
 
 - **[MMM-Olympia by ghlasse](https://github.com/GHLasse/MagicMirror-Olympia-Module)** <br> A module that displays the medals for the current summer olympics.
