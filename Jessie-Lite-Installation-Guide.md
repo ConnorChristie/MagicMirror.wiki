@@ -109,6 +109,10 @@ You are now ready to the MagicMirror using this script using PM2.
 
 `pm2 start mm.sh`
 
+Alternatively, if you wish to automatically restart MagicMirror when you make config changes, you may want to use:
+
+`pm2 start mm.sh --watch ~/MagicMirror/config/config.js`
+
 ### Enable restarting of the MagicMirror script:
 
 `pm2 save`
