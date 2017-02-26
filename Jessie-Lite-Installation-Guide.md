@@ -89,7 +89,7 @@ go back to root:
 
 Create the start script:
 
-`nano mm.sh`
+`sudo nano mm.sh`
 
 Add the following lines:
 
