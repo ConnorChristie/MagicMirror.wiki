@@ -98,6 +98,8 @@ The following modules are created by their respective authors:
 
 - **[MMM-GPSWeather by mochman](https://github.com/mochman/MMM-GPSWeather)** <br> Display weather from a self-updated GPS Location.
 
+- **[MMM-Hello-Mirror by Matzefication](https://github.com/Matzefication/MMM-Hello-Mirror)** <br> Voice-Control for the MagicMirror based in Google Speech Recognizer (annyang). Send a notification to all other modules on voice detection.
+
 - **[MMM-HH-LocalTransport by georg90](https://github.com/georg90/MMM-HH-LocalTransport)** <br> Display local transport in Hamburg/Germany.
 
 - **[mm-hide-all by masters1222](https://github.com/masters1222/mm-hide-all)** <br> Hide all modules on your screen.
