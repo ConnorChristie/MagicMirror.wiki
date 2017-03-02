@@ -299,5 +299,8 @@ The following modules are created by their respective authors:
 - **[MMM-RandomQuranAyah
  by Slamet PS](https://github.com/slametps/MMM-RandomQuranAyah)** <br> Display ayah/verse of Qur'an randomly.
 
+- **[MMM-RottenTomatoes
+ by AdamMoses-GitHub](https://github.com/AdamMoses-GitHub/MMM-RottenTomatoes)** <br> Displays the Rotten Tomatoes meter score for the current box office and movies coming soon. 
+
 ## Create your own module
 If you want to build your own modules, check out the [MagicMirror² Module Development Documentation](https://github.com/MichMich/MagicMirror/tree/develop/modules)
