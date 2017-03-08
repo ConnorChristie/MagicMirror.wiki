@@ -36,8 +36,7 @@ go to "Boot Options" and change boot to "Desktop" or "Desktop Autologin"
 
 ## Get and install MagicMirror with the Automatic Installer:
 
-`curl -sL https://raw.githubusercontent.com/MichMich/MagicMirror/master/installers/raspberry.sh | bash
-cd ~/MagicMirror`
+`curl -sL https://raw.githubusercontent.com/MichMich/MagicMirror/master/installers/raspberry.sh | bash`
 
 ## Go to MagicMirror folder:
 
