@@ -297,6 +297,8 @@ The following modules are created by their respective authors:
 
 - **[MMM-TweetsByTimelineOrList
  by AdamMoses-GitHub](https://github.com/AdamMoses-GitHub/MMM-TweetsByTimelineOrList)** <br> Displays tweets a few at a time from a user's home timeline or list.
+- **[MMM-Astrology
+ by Cowboysdude-GitHub](https://github.com/cowboysdude/MMM-Astrology)** <br> Displays daily, weekly or monthly horoscopes for MM2.
 
 - **[MMM-RandomQuranAyah
  by Slamet PS](https://github.com/slametps/MMM-RandomQuranAyah)** <br> Display ayah/verse of Qur'an randomly.
