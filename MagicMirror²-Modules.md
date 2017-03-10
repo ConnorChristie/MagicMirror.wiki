@@ -309,5 +309,8 @@ The following modules are created by their respective authors:
 - **[MMM-History
  by Cowboysdude-GitHub](https://github.com/cowboysdude/MMM-History)** <br> Displays History that happened on today's date.
 
+- **[MMM-Recipe
+ by Cowboysdude-GitHub](https://github.com/cowboysdude/MMM-Recipe)** <br> Displays a new recipe everyday on your MM2.
+
 ## Create your own module
 If you want to build your own modules, check out the [MagicMirror² Module Development Documentation](https://github.com/MichMich/MagicMirror/tree/develop/modules)
