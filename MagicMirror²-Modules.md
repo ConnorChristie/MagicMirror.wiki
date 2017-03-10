@@ -305,7 +305,7 @@ The following modules are created by their respective authors:
  by AdamMoses-GitHub](https://github.com/AdamMoses-GitHub/MMM-RottenTomatoes)** <br> Displays the Rotten Tomatoes meter score for the current box office and movies coming soon. 
 
 - **[MMM-History
- by Cowboysdude-GitHub](https://github.com/cowboysude-GitHub/MMM-History)** <br> Displays History that happened on today's date.
+ by Cowboysdude-GitHub](https://github.com/cowboysdude/MMM-History)** <br> Displays History that happened on today's date.
 
 ## Create your own module
 If you want to build your own modules, check out the [MagicMirror² Module Development Documentation](https://github.com/MichMich/MagicMirror/tree/develop/modules)
