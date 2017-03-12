@@ -312,5 +312,8 @@ The following modules are created by their respective authors:
 - **[MMM-Recipe
  by Cowboysdude-GitHub](https://github.com/cowboysdude/MMM-Recipe)** <br> Displays a new recipe everyday on your MM2.
 
+- **[MMM-PrayerTime
+ by Slamet PS](https://github.com/slametps/MMM-PrayerTime)** <br> Displays moslem praying time with Adhan recital.
+
 ## Create your own module
 If you want to build your own modules, check out the [MagicMirror² Module Development Documentation](https://github.com/MichMich/MagicMirror/tree/develop/modules)
