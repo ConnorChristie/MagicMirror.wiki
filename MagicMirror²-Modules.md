@@ -315,5 +315,7 @@ The following modules are created by their respective authors:
 - **[MMM-PrayerTime
  by Slamet PS](https://github.com/slametps/MMM-PrayerTime)** <br> Displays moslem praying time with Adhan recital.
 
+- **[MMM-MovieListings by Tueti](https://github.com/Tueti/MMM-MovieListings)** <br> Displays the currently airing top movies in theaters around you.
+
 ## Create your own module
 If you want to build your own modules, check out the [MagicMirror² Module Development Documentation](https://github.com/MichMich/MagicMirror/tree/develop/modules)
