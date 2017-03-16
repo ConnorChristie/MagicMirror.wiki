@@ -33,7 +33,7 @@ To install 3rd party or your own custom modules just follow these steps:
     ```
     to the list of modules. You can look at the default modules for examples and further details can be found on the main readme.
 
-##3rd party modules:
+##3rd party modules (sorted from a-z):
 The following modules are created by their respective authors:
 
 - **[MMM-Advent by Jopyth](https://github.com/Jopyth/MMM-Advent)** <br> Display a candle burning down towards a specific date (e.g. an advent candle).
@@ -41,6 +41,8 @@ The following modules are created by their respective authors:
 - **[MMM-AirQuality by CFenner](https://github.com/CFenner/MagicMirror-AirQuality-Module)** <br> Display the air quality index a for a certain location.
 
 - **[MMM-Alexa by sakirtemel](https://github.com/sakirtemel/MMM-alexa)** <br> Amazon Alexa integration with using Javascript only.
+
+- **[MMM-Astrology by Cowboysdude](https://github.com/cowboysdude/MMM-Astrology)** <br> Displays daily, weekly or monthly horoscopes for MM2.
 
 - **[MMM-aviationwx by stuloh](https://github.com/stuloh/MMM-aviationwx)** <br> Display aviation weather (METAR) and FAA delay data for continental U.S. airports.
 
@@ -66,9 +68,13 @@ The following modules are created by their respective authors:
 
 - **[DailyXKCD by Blastitt](https://github.com/Blastitt/DailyXKCD)** <br> Displays the daily XKCD web comic.
 
+- **[MMM-DCMetroTrainTimes by AdamMoses-GitHub](https://github.com/AdamMoses-GitHub/MMM-DCMetroTrainTimes)** <br> Displays the arrival time of trains to any station in the Washington DC subway metro system (WMATA) as well as incidents reported for any of the line colors.
+
 - **[MMM-dht22 by nebulx29](https://github.com/nebulx29/MMM-dht22)** <br> displays temperature/humidity readings from DHT22 sensor connected via GPIOs
 
 - **[MMM-DHT by bernardpletikosa](https://github.com/bernardpletikosa/MMM-DHT-Sensor)** <br> displays temperature/humidity readings from DHT11 sensor
+
+- **[MMM-DVB by skastenholz](https://github.com/skastenholz/MMM-DVB)** <br> Station monitor for the Dresden/Germany local transport (DVB) bus, tram and train system.
 
 - **[MMM-DWD-WarnWeather by LukeSkywalker92](https://github.com/LukeSkywalker92/MMM-DWD-WarnWeather)** <br> Displays weather warnings for Germany.
 
@@ -106,6 +112,8 @@ The following modules are created by their respective authors:
 
 - **[mm-hide-all by masters1222](https://github.com/masters1222/mm-hide-all)** <br> Hide all modules on your screen.
 
+- **[MMM-History by Cowboysdude](https://github.com/cowboysdude/MMM-History)** <br> Displays History that happened on today's date.
+
 - **[MMM-horoscope](https://github.com/morozgrafix/MMM-horoscope)** <br> Displays Daily Horoscope.
 
 - **[MMM-HTTPRequestDisplay by Eunanibus](https://github.com/Eunanibus/MMM-HTTPRequestDisplay)** <br> Display XML data from a HTTP response.
@@ -130,8 +138,6 @@ The following modules are created by their respective authors:
 
 - **[MMM-KVV by yo-less](https://github.com/yo-less/MMM-KVV)** <br> Station monitor for the Karlsruhe/Germany local transport (KVV) bus, tram and train system.
 
-- **[MMM-DVB by skastenholz](https://github.com/skastenholz/MMM-DVB)** <br> Station monitor for the Dresden/Germany local transport (DVB) bus, tram and train system.
-
 - **[MMM-LocalTransport by CFenner](https://github.com/CFenner/MagicMirror-LocalTransport-Module)** <br> Display the next public transport connections for a certain route.
 
 - **[MMM-meteoblueCurrent by Bangee44](https://github.com/Bangee44/MMM-meteoblueCurrent)** <br> Display current weather based on the Meteoblue.com API.
@@ -143,6 +149,8 @@ The following modules are created by their respective authors:
 - **[motiondetector by alexyak](https://github.com/alexyak/motiondetector)** <br> Camera based motion detector.
 
 - **[MMM-MovieInfo by fewieden](https://github.com/fewieden/MMM-MovieInfo)** <br> Display information about upcoming movies (title, cover, genre, rating, plot).
+
+- **[MMM-MovieListings by Tueti](https://github.com/Tueti/MMM-MovieListings)** <br> Displays the currently airing top movies in theaters around you.
 
 - **[mm-music-player by masters1222](https://github.com/masters1222/mm-music-player)** <br> Simple player to play your music.
 
@@ -170,6 +178,8 @@ The following modules are created by their respective authors:
 
 - **[MMM-OpenTherm by RedNax67](https://github.com/RedNax67/MMM-OpenTherm)** <br> Display information from your OpenTherm gateway.
 
+- **[MMM-Paris-RATP-PG by da4throux](https://github.com/da4throux/MMM-Paris-RATP-PG)** <br> time to the next train & buses leaving a list stations for Paris (RATP)
+
 - **[MMM-pihole-stats by SheyaBernstein](https://github.com/sheyabernstein/MMM-pihole-stats)** <br> Display stats from Pi-Hole DNS ad blocking.
 
 - **[phone-notification-mirror by ronny3050](https://github.com/ronny3050/phone-notification-mirror)** <br> Displays and alerts mirror users on new phone notifications.
@@ -186,11 +196,17 @@ The following modules are created by their respective authors:
 
 - **[MMM-Podcast by PtrBld](https://github.com/ptrbld/MMM-Podcast)** <br> This module can show/hide a video downloaded from a Podcast or a private server (needs static file path). At the moment you can only display the video by clicking a button (use the MMM-Button module).
 
+- **[MMM-PrayerTime by Slamet PS](https://github.com/slametps/MMM-PrayerTime)** <br> Displays moslem praying time with Adhan recital.
+
 - **[MMM-PublicTransportBerlin by deg0nz](https://github.com/deg0nz/MMM-PublicTransportBerlin)** <br> Display departures for public transport in Berlin and Brandenburg (Covers VBB Area).
 
 - **[MMM-RandomPhoto by diego-vieira](https://github.com/diego-vieira/MMM-RandomPhoto)** <br> A module that will load a random photo from an URL.
 
+- **[MMM-RandomQuranAyah by Slamet PS](https://github.com/slametps/MMM-RandomQuranAyah)** <br> Display ayah/verse of Qur'an randomly.
+
 - **[random_quotes by KirAsh4](https://github.com/KirAsh4/random_quotes/)** <br> Display random quotes from brainyquote.
+
+- **[MMM-Recipe by Cowboysdude](https://github.com/cowboysdude/MMM-Recipe)** <br> Displays a new recipe everyday on your MM2.
 
 - **[MMM-Remote-Control by Jopyth](https://github.com/Jopyth/MMM-Remote-Control)** <br> Cleanly shutdown (or reboot) your mirror, edit which modules are shown on your mirror and turn your monitor off and on from a simple website, i.e. from your smartphone.
 
@@ -199,6 +215,8 @@ The following modules are created by their respective authors:
 - **[MMM-Rest by Tuxdiver](https://github.com/Tuxdiver/MMM-Rest)** <br> Fetching REST data and display them on the mirror.
 
 - **[MMM-RNV by yawns](https://github.com/yawnsde/MMM-RNV)** <br> Monitor a given station in the RNV traffic network
+
+- **[MMM-RottenTomatoes by AdamMoses-GitHub](https://github.com/AdamMoses-GitHub/MMM-RottenTomatoes)** <br> Displays the Rotten Tomatoes meter score for the current box office and movies coming soon. 
 
 - **[MMM-RSS-FEED by taolanoz](https://github.com/Taolanoz/MMM-RSS-FEED)** <br>  Display any RSS feed
 
@@ -211,6 +229,8 @@ The following modules are created by their respective authors:
 - **[MMM-shabbat by SheyaBernstein](https://github.com/sheyabernstein/MMM-shabbat)** <br> Display shabbat times for the current week and optionally hide all modules.
 
 - **[MMM-ShipmentTracking by fewieden](https://github.com/fewieden/MMM-ShipmentTracking)** <br> Display your shipment tracking status.
+
+- **[MMM-SimpleLogo by frdteknikelektro](https://github.com/frdteknikelektro/MMM-SimpleLogo)** <br> Simply displays logo with local image file path or url.
 
 - **[Snow by nhubbard](https://github.com/nhubbard/MagicPlugins/tree/master/snow)** <br> Get your festive on. Put snow in the background for winter or anti burn-in purposes... your family won't know the difference.
 
@@ -258,7 +278,17 @@ The following modules are created by their respective authors:
 
 - **[MMM-TTS by fewieden](https://github.com/fewieden/MMM-TTS)** <br> Offline Text-To-Speech based on festival.
 
+- **[MMM-TweetsByTimelineOrList by AdamMoses-GitHub](https://github.com/AdamMoses-GitHub/MMM-TweetsByTimelineOrList)** <br> Displays tweets a few at a time from a user's home timeline or list.
+
 - **[twitControl by Blastitt](https://github.com/Blastitt/twitControl)** <br> Display your Twitter feed.
+
+- **[MMM-TwitterTrendsByPlace by AdamMoses-GitHub](https://github.com/AdamMoses-GitHub/MMM-TwitterTrendsByPlace)** <br> Displays the Twitter Trending Topics for a given place or city, as well as showing the tweet volume for each topic.
+
+- **[MMM-UKLiveBusStopInfo by nwootton](https://github.com/nwootton/MMM-UKLiveBusStopInfo)** <br> This module displays LIVE UK bus information about a specific bus stop.
+
+- **[MMM-UKNationalRail by nwootton](https://github.com/nwootton/MMM-UKNationalRail)** <br> This module displays LIVE UK National Rail train arrivals & departures from a specified station.
+
+- **[MMM-updateFromStdOut by msteinkogler](https://github.com/MichMich/MagicMirror/tree/develop/modules)** <br> Display temperature readings from a USB DVB-T stick acting as a 433Mhz SDR, receiving input from a cheap wireless weather sensor (GT-WT-01).
 
 - **[MMM-Vindsiden by erikmohn](https://github.com/erikmohn/MMM-Vindsiden)** <br> Display weather data from weather stations available at vindsiden.no(Norway)...
 
@@ -285,43 +315,6 @@ The following modules are created by their respective authors:
 - **[MMM-WunderGround by RedNax67](https://github.com/RedNax67/MMM-WunderGround)** <br> Display weather based on wunderground API.
 
 - **[MMM-Wunderlist by PaViRo](https://github.com/paviro/MMM-Wunderlist)** <br> Displays your Wunderlist todos on your mirror ...
-
-- **[MMM-SimpleLogo by frdteknikelektro](https://github.com/frdteknikelektro/MMM-SimpleLogo)** <br> Simply displays logo with local image file path or url.
-
-- **[MMM-Paris-RATP-PG by da4throux](https://github.com/da4throux/MMM-Paris-RATP-PG)** <br> time to the next train & buses leaving a list stations for Paris (RATP)
-
-- **[MMM-TwitterTrendsByPlace by AdamMoses-GitHub](https://github.com/AdamMoses-GitHub/MMM-TwitterTrendsByPlace)** <br> Displays the Twitter Trending Topics for a given place or city, as well as showing the tweet volume for each topic.
-
-- **[MMM-DCMetroTrainTimes
- by AdamMoses-GitHub](https://github.com/AdamMoses-GitHub/MMM-DCMetroTrainTimes)** <br> Displays the arrival time of trains to any station in the Washington DC subway metro system (WMATA) as well as incidents reported for any of the line colors.
-
-- **[MMM-TweetsByTimelineOrList
- by AdamMoses-GitHub](https://github.com/AdamMoses-GitHub/MMM-TweetsByTimelineOrList)** <br> Displays tweets a few at a time from a user's home timeline or list.
-- **[MMM-Astrology
- by Cowboysdude-GitHub](https://github.com/cowboysdude/MMM-Astrology)** <br> Displays daily, weekly or monthly horoscopes for MM2.
-
-- **[MMM-RandomQuranAyah
- by Slamet PS](https://github.com/slametps/MMM-RandomQuranAyah)** <br> Display ayah/verse of Qur'an randomly.
-
-- **[MMM-RottenTomatoes
- by AdamMoses-GitHub](https://github.com/AdamMoses-GitHub/MMM-RottenTomatoes)** <br> Displays the Rotten Tomatoes meter score for the current box office and movies coming soon. 
-
-- **[MMM-History
- by Cowboysdude-GitHub](https://github.com/cowboysdude/MMM-History)** <br> Displays History that happened on today's date.
-
-- **[MMM-Recipe
- by Cowboysdude-GitHub](https://github.com/cowboysdude/MMM-Recipe)** <br> Displays a new recipe everyday on your MM2.
-
-- **[MMM-PrayerTime
- by Slamet PS](https://github.com/slametps/MMM-PrayerTime)** <br> Displays moslem praying time with Adhan recital.
-
-- **[MMM-MovieListings by Tueti](https://github.com/Tueti/MMM-MovieListings)** <br> Displays the currently airing top movies in theaters around you.
-
-- **[MMM-updateFromStdOut by msteinkogler](https://github.com/MichMich/MagicMirror/tree/develop/modules)** <br> Display temperature readings from a USB DVB-T stick acting as a 433Mhz SDR, receiving input from a cheap wireless weather sensor (GT-WT-01).
-
-- **[MMM-UKNationalRail by nwootton](https://github.com/nwootton/MMM-UKNationalRail)** <br> This module displays LIVE UK National Rail train arrivals & departures from a specified station.
-
-- **[MMM-UKLiveBusStopInfo by nwootton](https://github.com/nwootton/MMM-UKLiveBusStopInfo)** <br> This module displays LIVE UK bus information about a specific bus stop.
 
 ## Create your own module
 If you want to build your own modules, check out the [MagicMirror² Module Development Documentation](https://github.com/MichMich/MagicMirror/tree/develop/modules)
