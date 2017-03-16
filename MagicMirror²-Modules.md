@@ -317,5 +317,7 @@ The following modules are created by their respective authors:
 
 - **[MMM-MovieListings by Tueti](https://github.com/Tueti/MMM-MovieListings)** <br> Displays the currently airing top movies in theaters around you.
 
+- **[MMM-updateFromStdOut by msteinkogler](https://github.com/MichMich/MagicMirror/tree/develop/modules)** <br> Display temperature readings from a USB DVB-T stick acting as a 433Mhz SDR, receiving input from a cheap wireless weather sensor (GT-WT-01).
+
 ## Create your own module
 If you want to build your own modules, check out the [MagicMirror² Module Development Documentation](https://github.com/MichMich/MagicMirror/tree/develop/modules)
