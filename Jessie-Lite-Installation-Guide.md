@@ -78,7 +78,7 @@ PM2 will now show you a command you need to execute.
 
 The code is:
 
-`sudo su -c "env PATH=$PATH:/usw/bin pm2 startup linux -u pi --hp /home/pi"`
+`sudo su -c "env PATH=$PATH:/usr/bin pm2 startup linux -u pi --hp /home/pi"`
 
 ### Make a MagicMirror start script:
 
