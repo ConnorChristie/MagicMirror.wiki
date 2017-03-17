@@ -284,8 +284,6 @@ The following modules are created by their respective authors:
 
 - **[MMM-TwitterTrendsByPlace by AdamMoses-GitHub](https://github.com/AdamMoses-GitHub/MMM-TwitterTrendsByPlace)** <br> Displays the Twitter Trending Topics for a given place or city, as well as showing the tweet volume for each topic.
 
-- **[MMM-UKLiveBusStopInfo by nwootton](https://github.com/nwootton/MMM-UKLiveBusStopInfo)** <br> This module displays LIVE UK bus information about a specific bus stop.
-
 - **[MMM-UKNationalRail by nwootton](https://github.com/nwootton/MMM-UKNationalRail)** <br> This module displays LIVE UK National Rail train arrivals & departures from a specified station.
 
 - **[MMM-updateFromStdOut by msteinkogler](https://github.com/MichMich/MagicMirror/tree/develop/modules)** <br> Display temperature readings from a USB DVB-T stick acting as a 433Mhz SDR, receiving input from a cheap wireless weather sensor (GT-WT-01).
