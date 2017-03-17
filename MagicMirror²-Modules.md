@@ -40,6 +40,8 @@ The following modules are created by their respective authors:
 
 - **[MMM-AirQuality by CFenner](https://github.com/CFenner/MagicMirror-AirQuality-Module)** <br> Display the air quality index a for a certain location.
 
+- **[MMM-AlarmClock by fewieden](https://github.com/fewieden/MMM-AlarmClock )** <br> Alarm Clock Module for MagicMirror2. (touch and non-touch)
+
 - **[MMM-Alexa by sakirtemel](https://github.com/sakirtemel/MMM-alexa)** <br> Amazon Alexa integration with using Javascript only.
 
 - **[MMM-Astrology by Cowboysdude](https://github.com/cowboysdude/MMM-Astrology)** <br> Displays daily, weekly or monthly horoscopes for MM2.
@@ -148,7 +150,7 @@ The following modules are created by their respective authors:
 
 - **[motiondetector by alexyak](https://github.com/alexyak/motiondetector)** <br> Camera based motion detector.
 
-- **[MMM-MovieInfo by fewieden](https://github.com/fewieden/MMM-MovieInfo)** <br> Display information about upcoming movies (title, cover, genre, rating, plot).
+- **[MMM-MovieInfo by fewieden](https://github.com/fewieden/MMM-MovieInfo)** <br> Display information about upcoming movies (title, cover, genre, rating, plot) or discover movies with custom filters.
 
 - **[MMM-MovieListings by Tueti](https://github.com/Tueti/MMM-MovieListings)** <br> Displays the currently airing top movies in theaters around you.
 
@@ -164,7 +166,9 @@ The following modules are created by their respective authors:
 
 - **[MMM-nextbike by yo-less](https://github.com/yo-less/MMM-nextbike)** <br> Station monitor for the nextbike bike-sharing network.
 
-- **[MMM-NFL by fewieden](https://github.com/fewieden/MMM-NFL)** <br> Display scores of National Football League.
+- **[MMM-NFL by fewieden](https://github.com/fewieden/MMM-NFL)** <br> Display scores of National Football League (optional voice-control).
+
+- **[MMM-NHL by fewieden](https://github.com/fewieden/MMM-NHL)** <br> Display scores of National Hockey League.
 
 - **[MMM-NoteTaker by joanaz](https://github.com/joanaz/MMM-NoteTaker)** <br> Display your notes stored by Alexa skill [Note Taker](https://github.com/joanaz/AS-NoteTaker).
 
@@ -234,7 +238,7 @@ The following modules are created by their respective authors:
 
 - **[Snow by nhubbard](https://github.com/nhubbard/MagicPlugins/tree/master/snow)** <br> Get your festive on. Put snow in the background for winter or anti burn-in purposes... your family won't know the difference.
 
-- **[MMM-soccer by fewieden](https://github.com/fewieden/MMM-soccer)** <br> A module that displays standings from European Soccer (Football) leagues.
+- **[MMM-soccer by fewieden](https://github.com/fewieden/MMM-soccer)** <br> A module that displays standings from European Soccer (Football) leagues. (optional voice-control)
 
 - **[MMM-SoccerLiveScore by LukeSkywalker92](https://github.com/LukeSkywalker92/MMM-SoccerLiveScore)** <br> A module that displays live scores of your favorite soccer leagues/competitions.
 
@@ -291,6 +295,8 @@ The following modules are created by their respective authors:
 - **[MMM-Vindsiden by erikmohn](https://github.com/erikmohn/MMM-Vindsiden)** <br> Display weather data from weather stations available at vindsiden.no(Norway)...
 
 - **[magic-mirror-voice by whyjustin](https://github.com/whyjustin/magic-mirror-voice)** <br> Voice control based on based on Sphinx and Alexa.
+
+- **[MMM-voice by fewieden](https://github.com/fewieden/MMM-voice)** <br> Offline Voice Recognition Module for MagicMirror2, with ability to control other modules, based on pocketsphinx.
 
 - **[voicecontrol by alexyak](https://github.com/alexyak/voicecontrol)** <br> Voice control based on snowboy.
 
