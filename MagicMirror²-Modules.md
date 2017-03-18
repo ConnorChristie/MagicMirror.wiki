@@ -159,6 +159,8 @@ The following modules are created by their respective authors:
 
 - **[MMM-nagios by qistoph](https://github.com/qistoph/MMM-nagios)** <br> A Magic Mirror Module for Nagios.
 
+- **[MMM-nasaastropic by nebulx29](https://github.com/nebulx29/MMM-nasaastropic)** <br> A Magic Mirror Module displaying NASA's astronomy picture of the day.
+
 - **[MMM-Nest by Mochman](https://github.com/mochman/MMM-Nest)** <br> A Magic Mirror Module for the Nest Thermostat.
 
 - **[MMM-Netatmo by CFenner](https://github.com/CFenner/MagicMirror-Netatmo-Module)** <br> Display your Netatmo in/outdoor weather station data on your MagicMirror.
