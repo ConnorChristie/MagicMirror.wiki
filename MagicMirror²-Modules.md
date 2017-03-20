@@ -239,6 +239,8 @@ The following modules are created by their respective authors:
 
 - **[MMM-SimpleLogo by frdteknikelektro](https://github.com/frdteknikelektro/MMM-SimpleLogo)** <br> Simply displays logo with local image file path or url.
 
+- **[MMM-SmokedMirror by Santanachia](https://github.com/Santanachia/MMM-SmokedMirror)** <br> Air pollution in Polish cities.
+
 - **[Snow by nhubbard](https://github.com/nhubbard/MagicPlugins/tree/master/snow)** <br> Get your festive on. Put snow in the background for winter or anti burn-in purposes... your family won't know the difference.
 
 - **[MMM-soccer by fewieden](https://github.com/fewieden/MMM-soccer)** <br> A module that displays standings from European Soccer (Football) leagues. (optional voice-control)
