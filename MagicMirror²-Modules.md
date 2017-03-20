@@ -65,6 +65,8 @@ The following modules are created by their respective authors:
 
 - **[MMM-Carousel by barnabycolby](https://github.com/barnabycolby/MMM-Carousel)** <br> Rotate modules, to save space on screen.
 
+- **[MMM-chromecast by flo80](https://github.com/flo80/MMM-chromecast)** <br> A module to directly cast from the MagicMirror server to a chromecast.
+
 - **[MMM-Clash-Royale by ian](https://github.com/ianperrin/MMM-Clash-Royale)** <br> A module that displays random Clash Royale decks.
 
 - **[MMM-DailyBibleVerse by Arthur Garza](https://github.com/arthurgarzajr/MMM-DailyBibleVerse.git)** <br> A module that displays the verse of the day from www.biblegateway.com.
