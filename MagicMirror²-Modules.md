@@ -1,6 +1,6 @@
 ### Jump to:
 - [Default Modules](#default-modules)
-- [3rd Party Modules](#3rd-party-modules)
+- [3rd Party Modules](#3rd-party-modules-sorted-from-a-z)
 
 ## Default modules:
 The following modules are installed by default.
