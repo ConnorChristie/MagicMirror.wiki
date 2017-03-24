@@ -83,6 +83,8 @@ The following modules are created by their respective authors:
 
 - **[MMM-DWD-WarnWeather by LukeSkywalker92](https://github.com/LukeSkywalker92/MMM-DWD-WarnWeather)** <br> Displays weather warnings for Germany.
 
+- **[MMM-EFA-departures](https://github.com/Dom1n1c/MMM-EFA-departures)** <br> Station monitor for local transport companies using the EFA system.
+
 - **[email-mirror by ronny3050](https://github.com/ronny3050/email-mirror)** <br> Display incoming emails.
 
 - **[MMM-FAA-Delay by nigel-daniels](https://github.com/nigel-daniels/MMM-FAA-Delay)** <br> Display information published by the FAA on delays and weather conditions at some US airports.
