@@ -37,6 +37,8 @@ to the list of modules. You can look at the default modules for examples and fur
 ## 3rd party modules (sorted from a-z):
 The following modules are created by their respective authors:
 
+- **[MagicMirror-Module-Template](https://github.com/roramirez/MagicMirror-Module-Template)**<br>  Module to help developers to start building their own modules for the MagicMirror.
+
 - **[MMM-Advent by Jopyth](https://github.com/Jopyth/MMM-Advent)** <br> Display a candle burning down towards a specific date (e.g. an advent candle).
 
 - **[MMM-AirQuality by CFenner](https://github.com/CFenner/MagicMirror-AirQuality-Module)** <br> Display the air quality index a for a certain location.
