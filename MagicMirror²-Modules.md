@@ -127,7 +127,7 @@ The following modules are created by their respective authors:
 
 - **[MMM-HTTPRequestDisplay by Eunanibus](https://github.com/Eunanibus/MMM-HTTPRequestDisplay)** <br> Display XML data from a HTTP response.
 
-- **[MMM-HK-Transport by Winston](https://github.com/winston/MMM-HK-Transport)** <br> Display the transport info in Hong Kong.
+- **[MMM-HK-Transport by Winston](https://github.com/winstonma/MMM-HK-Transport)** <br> Display the transport info in Hong Kong.
 
 - **[MMM-Hue by MitchSS](https://github.com/MitchSS/MMM-Hue)** <br> Display the status of groups or lights in your Philips Hue setup.
 
