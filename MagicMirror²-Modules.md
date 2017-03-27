@@ -255,6 +255,8 @@ The following modules are created by their respective authors:
 
 - **[MMM-SoccerLiveScore by LukeSkywalker92](https://github.com/LukeSkywalker92/MMM-SoccerLiveScore)** <br> A module that displays live scores of your favorite soccer leagues/competitions.
 
+- **[MMM-Solar by tkrywit](https://github.com/tkrywit/MMM-Solar)** <br> Display statistics from your Enphase Energy microinverter PV system.
+
 - **[MMM-Sonos by CFenner](https://github.com/CFenner/MagicMirror-Sonos-Module)** <br> Display the currently playing track of your Sonos system.
 
 - **[MMM-SpotifyConnectUI by CatoAntonsen](https://github.com/CatoAntonsen/MMM-SpotifyConnectUI)** <br> Display information from Spotify Connect e.g. cover, artist and track information.
