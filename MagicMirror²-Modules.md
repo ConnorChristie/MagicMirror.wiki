@@ -171,6 +171,8 @@ The following modules are created by their respective authors:
 
 - **[MMM-Nest by Mochman](https://github.com/mochman/MMM-Nest)** <br> A Magic Mirror Module for the Nest Thermostat.
 
+- **[MMM-NesteBussAtB](https://github.com/ottopaulsen/MMM-NesteBussAtB)** <br> A Magic Mirror Module that shows how many minutes until the next bus(es) goes from given bus stops.
+
 - **[MMM-Netatmo by CFenner](https://github.com/CFenner/MagicMirror-Netatmo-Module)** <br> Display your Netatmo in/outdoor weather station data on your MagicMirror.
 
 - **[MMM-NetworkScanner by ianperrin](https://github.com/ianperrin/MMM-NetworkScanner)** <br> Display the status of devices on the network based on their MAC address
