@@ -147,6 +147,8 @@ The following modules are created by their respective authors:
 
 - **[MMM-IPCam by RedNax67](https://github.com/RedNax67/MMM-IPCam)** <br> Display ipcam feed on MagicMirror.
 
+- **[MMM-json-feed by amcolash](https://github.com/amcolash/MMM-json-feed)** <br> Display data from any JSON source.
+
 - **[MMM-jokes by pvyParts](https://github.com/pvyParts/MMM-jokes)** <br> A module to load random jokes from the web.
 
 - **[MMM-KVV by yo-less](https://github.com/yo-less/MMM-KVV)** <br> Station monitor for the Karlsruhe/Germany local transport (KVV) bus, tram and train system.
