@@ -166,6 +166,8 @@ The following modules are created by their respective authors:
 
 - **[planetrise by croxis](https://github.com/croxis/planetrise)** <br> Display the rise and set times of the planets.
 
+- **[MMM-PlexDock by RobertShippey](https://github.com/RobertShippey/MMM-PlexDeck)** <br> Show "On Deck" titles from your local Plex Media Server
+
 - **[PlutoTime by croxis](https://github.com/croxis/PlutoTime)** <br> Display the next time on a clear morning or evening that you can go outside and experience the brightness of high noon on Pluto.
 
 - **[MMM-Podcast by PtrBld](https://github.com/ptrbld/MMM-Podcast)** <br> This module can show/hide a video downloaded from a Podcast or a private server (needs static file path). At the moment you can only display the video by clicking a button (use the MMM-Button module).
