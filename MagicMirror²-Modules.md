@@ -329,6 +329,8 @@ The following modules are created by their respective authors:
 
 - **[MMM-Voice-Control by dr4ke616](https://github.com/dr4ke616/MMM-Voice-Control)** <br> Voice control based on annyang.
 
+- **[MMM-vvsDeparture by niklaskappler](https://github.com/niklaskappler/MMM-vvsDeparture)** <br> Display departures for public transport in Stuttgart (Covers VVS Area).
+
 - **[MMM-WatchDog by MichMich](https://github.com/MichMich/MMM-WatchDog)** <br> Keeps an eye on your UI and quits app in case the UI crashes. If you combine this with the PM2 process manager, MM2 will automaticly restart after a UI failure.
 
 - **[MMM-weatherchart by paphko](https://github.com/paphko/mmm-weatherchart)** <br> Display a weather diagram provided by yr.no.
