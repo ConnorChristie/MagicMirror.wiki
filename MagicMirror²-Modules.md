@@ -201,7 +201,7 @@ The following modules are created by their respective authors:
 
 - **[MMM-OpenTherm by RedNax67](https://github.com/RedNax67/MMM-OpenTherm)** <br> Display information from your OpenTherm gateway.
 
-- **[MMM-Paris-RATP-PG by da4throux](https://github.com/da4throux/MMM-Paris-RATP-PG)** <br> time to the next train & buses leaving a list stations for Paris (RATP)
+- **[MMM-Paris-RATP-PG by da4throux](https://github.com/da4throux/MMM-Paris-RATP-PG)** <br> time to the next train & buses leaving a list stations for Paris (RATP) along with Velib stations availability for bikes or spaces
 
 - **[MMM-pihole-stats by SheyaBernstein](https://github.com/sheyabernstein/MMM-pihole-stats)** <br> Display stats from Pi-Hole DNS ad blocking.
 
