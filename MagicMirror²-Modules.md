@@ -71,6 +71,8 @@ The following modules are created by their respective authors:
 
 - **[MMM-Clash-Royale by ian](https://github.com/ianperrin/MMM-Clash-Royale)** <br> A module that displays random Clash Royale decks.
 
+- **[MMM-Cocktails by Mykle1](https://github.com/mykle1/MMM-Cocktails)** <br> How to make all kinds of mixed drinks - Instructions, ingredients and images. For MagicMirror²
+
 - **[MMM-DailyBibleVerse by Arthur Garza](https://github.com/arthurgarzajr/MMM-DailyBibleVerse.git)** <br> A module that displays the verse of the day from www.biblegateway.com.
 
 - **[DailyXKCD by Blastitt](https://github.com/Blastitt/DailyXKCD)** <br> Displays the daily XKCD web comic.
