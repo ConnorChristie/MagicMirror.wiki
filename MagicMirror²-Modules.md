@@ -85,6 +85,8 @@ The following modules are created by their respective authors:
 
 - **[MMM-DVB by skastenholz](https://github.com/skastenholz/MMM-DVB)** <br> Station monitor for the Dresden/Germany local transport (DVB) bus, tram and train system.
 
+- **[MMM-EARTH by Mykle1](https://github.com/mykle1/MMM-EARTH)** <br> Watch the sunlit side of Earth as it rotates.
+
 - **[MMM-DWD-WarnWeather by LukeSkywalker92](https://github.com/LukeSkywalker92/MMM-DWD-WarnWeather)** <br> Displays weather warnings for Germany.
 
 - **[MMM-EFA-departures](https://github.com/Dom1n1c/MMM-EFA-departures)** <br> Station monitor for local transport companies using the EFA system.
