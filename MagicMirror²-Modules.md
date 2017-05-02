@@ -178,6 +178,8 @@ See how we look - from 1,000,000 miles away!
 
 - **[mm-music-player by masters1222](https://github.com/masters1222/mm-music-player)** <br> Simple player to play your music.
 
+- **[MMM-mvgmunich by mrVragec](https://github.com/mrVragec/MMM-mvgmunich)** <br> Displays the public transport information for Munich - Germany.
+
 - **[MMM-nagios by qistoph](https://github.com/qistoph/MMM-nagios)** <br> A Magic Mirror Module for Nagios.
 
 - **[MMM-nasaastropic by nebulx29](https://github.com/nebulx29/MMM-nasaastropic)** <br> A Magic Mirror Module displaying NASA's astronomy picture of the day.
@@ -325,6 +327,8 @@ See how we look - from 1,000,000 miles away!
 - **[MMM-UKLiveBusStopInfo by nwootton](https://github.com/nwootton/MMM-UKLiveBusStopInfo)** <br> This module displays LIVE UK information about a specific bus stop and the routes that serve it.
 
 - **[MMM-updateFromStdOut by msteinkogler](https://github.com/MichMich/MagicMirror/tree/develop/modules)** <br> Display temperature readings from a USB DVB-T stick acting as a 433Mhz SDR, receiving input from a cheap wireless weather sensor (GT-WT-01).
+
+- **[MMM-uptimerobot by mrVragec](https://github.com/mrVragec/MMM-uptimerobot)** <br> Display monitor data (online/offline detection) from https://uptimerobot.com/.
 
 - **[MMM-Vindsiden by erikmohn](https://github.com/erikmohn/MMM-Vindsiden)** <br> Display weather data from weather stations available at vindsiden.no(Norway)...
 
