@@ -62,7 +62,7 @@ The following modules are created by their respective authors:
 
 - **[MMM-Clash-Royale by ian](https://github.com/ianperrin/MMM-Clash-Royale)** <br> A module that displays random Clash Royale decks.
 
-- ** [MMM-cryptocoin by kodejak] (https://github.com/kodejak/MMM-cryptocoin)** <br> A module that displays one or more cryptocoins e.g. BTC, ETC, DASH, ... .
+- **[MMM-cryptocoin by kodejak] (https://github.com/kodejak/MMM-cryptocoin)** <br> A module that displays one or more cryptocoins e.g. BTC, ETC, DASH, ... .
 
 - **[DailyXKCD by Blastitt](https://github.com/Blastitt/DailyXKCD)** <br> Displays the daily XKCD web comic.
 
