@@ -47,6 +47,8 @@ The following modules are created by their respective authors:
 
 - **[MMM-Alexa by sakirtemel](https://github.com/sakirtemel/MMM-alexa)** <br> Amazon Alexa integration with using Javascript only.
 
+- **[MMM-awesome-alexa by dolanmiu](https://github.com/dolanmiu/MMM-awesome-alexa)** <br> Easy, hands free Amazon Alexa integration; activated, simply by saying "Alexa".
+
 - **[MMM-Astrology by Cowboysdude](https://github.com/cowboysdude/MMM-Astrology)** <br> Displays daily, weekly or monthly horoscopes for MM2.
 
 - **[MMM-aviationwx by stuloh](https://github.com/stuloh/MMM-aviationwx)** <br> Display aviation weather (METAR) and FAA delay data for continental U.S. airports.
