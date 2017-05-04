@@ -58,7 +58,11 @@ The following modules are created by their respective authors:
 
 - **[MMM-Carousel by barnabycolby](https://github.com/barnabycolby/MMM-Carousel)** <br> Rotate modules, to save space on screen.
 
+- **[MMM-chuck-joke by kodejak](https://github.com/kodejak/MMM-chuck-joke)** <br> A module that displays randomly one of ~600 Chuck Norris jokes.
+
 - **[MMM-Clash-Royale by ian](https://github.com/ianperrin/MMM-Clash-Royale)** <br> A module that displays random Clash Royale decks.
+
+- ** [MMM-cryptocoin by kodejak] (https://github.com/kodejak/MMM-cryptocoin)** <br> A module that displays one or more cryptocoins e.g. BTC, ETC, DASH, ... .
 
 - **[DailyXKCD by Blastitt](https://github.com/Blastitt/DailyXKCD)** <br> Displays the daily XKCD web comic.
 
