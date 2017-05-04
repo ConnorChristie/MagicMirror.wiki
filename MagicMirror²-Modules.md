@@ -178,6 +178,8 @@ See how we look - from 1,000,000 miles away!
 
 - **[MMM-MovieListings by Tueti](https://github.com/Tueti/MMM-MovieListings)** <br> Displays the currently airing top movies in theaters around you.
 
+- **[MMM-MPR121 by PatriceG](https://github.com/PatriceG/MMM-MPR121)** <br> Connects multiple touch (capacitive) buttons via a MPR121 touch controller to send notifications to other modules (based on MMM-Buttons)
+
 - **[mm-music-player by masters1222](https://github.com/masters1222/mm-music-player)** <br> Simple player to play your music.
 
 - **[MMM-mvgmunich by mrVragec](https://github.com/mrVragec/MMM-mvgmunich)** <br> Displays the public transport information for Munich - Germany.
