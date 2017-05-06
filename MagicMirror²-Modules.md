@@ -83,6 +83,8 @@ The following modules are created by their respective authors:
 
 - **[MMM-dht22 by nebulx29](https://github.com/nebulx29/MMM-dht22)** <br> displays temperature/humidity readings from DHT22 sensor connected via GPIOs
 
+- **[MMM-DHT22 by Bangee44](https://github.com/Bangee44/MMM-DHT22)** <br> Monitor the temperature and the humidity from a DHT22-Sensor on your Magic Mirror
+
 - **[MMM-DHT by bernardpletikosa](https://github.com/bernardpletikosa/MMM-DHT-Sensor)** <br> displays temperature/humidity readings from DHT11 sensor
 
 - **[MMM-DVB by skastenholz](https://github.com/skastenholz/MMM-DVB)** <br> Station monitor for the Dresden/Germany local transport (DVB) bus, tram and train system.
