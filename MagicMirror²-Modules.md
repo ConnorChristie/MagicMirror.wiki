@@ -276,6 +276,8 @@ See how we look - from 1,000,000 miles away!
 
 - **[Snow by nhubbard](https://github.com/nhubbard/MagicPlugins/tree/master/snow)** <br> Get your festive on. Put snow in the background for winter or anti burn-in purposes... your family won't know the difference.
 
+- **[MMM-Snow by MichMich](https://github.com/MichMich/MMM-Snow)** <br> More realistic snow plugin to improve your winter experience
+
 - **[MMM-soccer by fewieden](https://github.com/fewieden/MMM-soccer)** <br> A module that displays standings from European Soccer (Football) leagues. (optional voice-control)
 
 - **[MMM-SoccerLiveScore by LukeSkywalker92](https://github.com/LukeSkywalker92/MMM-SoccerLiveScore)** <br> A module that displays live scores of your favorite soccer leagues/competitions.
