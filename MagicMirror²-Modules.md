@@ -166,6 +166,8 @@ See how we look - from 1,000,000 miles away!
 
 - **[MMM-LocalTransport by CFenner](https://github.com/CFenner/MagicMirror-LocalTransport-Module)** <br> Display the next public transport connections for a certain route.
 
+- **[MMM-Lottery by Mykle1](https://github.com/mykle1/MMM-Lottery)** <br> A MagicMirror module that gives you lottery numbers, coinciding with US Powerball numbers.
+
 - **[MMM-max by mirko3000](https://github.com/mirko3000/MMM-max)** <br> Displays the status of you MAX! radiator thermostats via the MAX! cube gateway.
 
 - **[MMM-meteoblueCurrent by Bangee44](https://github.com/Bangee44/MMM-meteoblueCurrent)** <br> Display current weather based on the Meteoblue.com API.
