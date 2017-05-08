@@ -370,5 +370,7 @@ See how we look - from 1,000,000 miles away!
 
 - **[MMM-Wunderlist by PaViRo](https://github.com/paviro/MMM-Wunderlist)** <br> Displays your Wunderlist todos on your mirror ...
 
+- **[MMM-Wunderlist-Enhanced by DaveRicher](https://github.com/funsocietyirc/MMM-Wunderlist-Enhanced)** <br> A modified MMM-Wunderlist that allows you to create sub groupings using multiple lists...
+
 ## Create your own module
 If you want to build your own modules, check out the [MagicMirror² Module Development Documentation](https://github.com/MichMich/MagicMirror/tree/develop/modules)
