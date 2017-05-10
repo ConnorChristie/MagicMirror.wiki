@@ -198,6 +198,8 @@ The following modules are created by their respective authors:
 
 - **[MMM-Scrobbler by PtrBld](https://github.com/PtrBld/MMM-Scrobbler)** <br> Display the current playing song from Spotify, ITunes and Co.
 
+- **[MMM-SG-Transport by xuanyou](https://github.com/xuanyou/MMM-SG-Transport)** <br> Display bus arrival information in Singapore
+
 - **[MMM-shabbat by SheyaBernstein](https://github.com/sheyabernstein/MMM-shabbat)** <br> Display shabbat times for the current week and optionally hide all modules.
 
 - **[MMM-ShipmentTracking by fewieden](https://github.com/fewieden/MMM-ShipmentTracking)** <br> Display your shipment tracking status.
