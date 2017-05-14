@@ -41,7 +41,7 @@ The following modules are created by their respective authors:
 
 - **[MMM-Advent by Jopyth](https://github.com/Jopyth/MMM-Advent)** <br> Display a candle burning down towards a specific date (e.g. an advent candle).
 
-- **[MMM-AirQuality by CFenner](https://github.com/CFenner/MagicMirror-AirQuality-Module)** <br> Display the air quality index a for a certain location.
+- **[MMM-AirQuality by CFenner](https://github.com/CFenner/MMM-AirQuality)** <br> Display the air quality index for a certain location.
 
 - **[MMM-AlarmClock by fewieden](https://github.com/fewieden/MMM-AlarmClock )** <br> Alarm Clock Module for MagicMirror2. (touch and non-touch)
 
@@ -286,7 +286,7 @@ See how we look - from 1,000,000 miles away!
 
 - **[MMM-Solar by tkrywit](https://github.com/tkrywit/MMM-Solar)** <br> Display statistics from your Enphase Energy microinverter PV system.
 
-- **[MMM-Sonos by CFenner](https://github.com/CFenner/MagicMirror-Sonos-Module)** <br> Display the currently playing track of your Sonos system.
+- **[MMM-Sonos by CFenner](https://github.com/CFenner/MMM-Sonos)** <br> Display the currently playing track of your Sonos system.
 
 - **[MMM-SpotifyConnectUI by CatoAntonsen](https://github.com/CatoAntonsen/MMM-SpotifyConnectUI)** <br> Display information from Spotify Connect e.g. cover, artist and track information.
 
@@ -357,8 +357,6 @@ See how we look - from 1,000,000 miles away!
 - **[MMM-weatherchart by paphko](https://github.com/paphko/mmm-weatherchart)** <br> Display a weather diagram provided by yr.no.
 
 - **[MMM-WienerLinien by fewieden](https://github.com/fewieden/MMM-WienerLinien)** <br> Display Public Transport timetable of Vienna/Austria.
-
-- **[MMM-Windfinder by CFenner](https://github.com/CFenner/MagicMirror-Windfinder-Module)** <br> Display the wind forecast for a location, important for surfers & sailors.
 
 - **[MMM-wordnik by Vendittelli](https://github.com/SVendittelli/MMM-wordnik)** <br> Get the word of the day, its definition, and origin ...
 
