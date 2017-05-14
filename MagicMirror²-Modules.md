@@ -164,7 +164,7 @@ See how we look - from 1,000,000 miles away!
 
 - **[MMM-KVV by yo-less](https://github.com/yo-less/MMM-KVV)** <br> Station monitor for the Karlsruhe/Germany local transport (KVV) bus, tram and train system.
 
-- **[MMM-LocalTransport by CFenner](https://github.com/CFenner/MagicMirror-LocalTransport-Module)** <br> Display the next public transport connections for a certain route.
+- **[MMM-LocalTransport by CFenner](https://github.com/CFenner/MMM-LocalTransport)** <br> Display the next public transport connections for a certain route.
 
 - **[MMM-Lottery by Mykle1](https://github.com/mykle1/MMM-Lottery)** <br> A MagicMirror module that gives you truly random lottery numbers, coinciding with many International lotteries.
 
@@ -196,7 +196,7 @@ See how we look - from 1,000,000 miles away!
 
 - **[MMM-NesteBussAtB by ottopaulsen](https://github.com/ottopaulsen/MMM-NesteBussAtB)** <br> A Magic Mirror Module that shows how many minutes until the next bus(es) goes from given bus stops.
 
-- **[MMM-Netatmo by CFenner](https://github.com/CFenner/MagicMirror-Netatmo-Module)** <br> Display your Netatmo in/outdoor weather station data on your MagicMirror.
+- **[MMM-Netatmo by CFenner](https://github.com/CFenner/MMM-Netatmo)** <br> Display your Netatmo in/outdoor weather station data on your MagicMirror.
 
 - **[MMM-NetworkScanner by ianperrin](https://github.com/ianperrin/MMM-NetworkScanner)** <br> Display the status of devices on the network based on their MAC address
 
