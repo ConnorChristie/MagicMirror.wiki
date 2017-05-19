@@ -162,6 +162,8 @@ See how we look - from 1,000,000 miles away!
 
 - **[MMM-jokes by pvyParts](https://github.com/pvyParts/MMM-jokes)** <br> A module to load random jokes from the web.
 
+- **[MMM-KeyBindings by shbatm](https://github.com/shbatm/MMM-KeyBindings)** <br> A module for getting bluetooth remote control and keyboard inputs
+
 - **[MMM-kudos by thomo](https://github.com/thomo/MMM-kudos)** <br> Compliment clone - allows to define when (at which hour) the used kudo(compliment) subset will change and you can define further subsets - up to one for each hour.
 
 - **[MMM-KVV by yo-less](https://github.com/yo-less/MMM-KVV)** <br> Station monitor for the Karlsruhe/Germany local transport (KVV) bus, tram and train system.
