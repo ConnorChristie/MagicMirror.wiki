@@ -112,6 +112,8 @@ See how we look - from 1,000,000 miles away!
 
 - **[MMM-Formula1 by ian](https://github.com/ianperrin/MMM-Formula1)** <br> A module that displays the driver standings from the current Formula 1 season.
 
+- **[MMM-Fortune by Mykle1](https://github.com/mykle1/MMM-Fortune)** <br> A fortune cookie for your MagicMirror.
+
 - **[MMM-FreeBox-Monitor by tataille](https://github.com/tataille/MMM-FreeBox-Monitor)** <br> Display data from your FreeBox v6 server (Revolution) from the french ISP free.
 
 - **[MMM-FRITZ-Box-Callmonitor by PaViRo](https://github.com/paviro/MMM-FRITZ-Box-Callmonitor)** <br> FRITZ!Box Callmonitor (Display an alert when someone is calling and offers a call history...)
