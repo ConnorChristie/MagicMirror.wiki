@@ -42,6 +42,10 @@ The following modules are created by their respective authors:
 
 - **[MMM-AirQuality by CFenner](https://github.com/CFenner/MagicMirror-AirQuality-Module)** <br> Display the air quality index a for a certain location.
 
+- **[MMM-alertRsensoralerts by sqall](https://github.com/sqall01/MMM-alertRsensoralerts)** <br> Displays alertR sensor alerts on the mirror. . 
+
+- **[MMM-alertRsensors by sqall](https://github.com/sqall01/MMM-alertRsensors)** <br> Displays alertR sensors on the mirror. 
+
 - **[MMM-Alexa by sakirtemel](https://github.com/sakirtemel/MMM-alexa)** <br> Amazon Alexa integration with using Javascript only.
 
 - **[MMM-aviationwx by stuloh](https://github.com/stuloh/MMM-aviationwx)** <br> Display aviation weather (METAR) and FAA delay data for continental U.S. airports.
