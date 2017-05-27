@@ -162,6 +162,8 @@ The following modules are created by their respective authors:
 
 - **[MMM-OpenTherm by RedNax67](https://github.com/RedNax67/MMM-OpenTherm)** <br> Display information from your OpenTherm gateway.
 
+- **[MMM-pekavm by ytmytm](https://github.com/ytmytm/MMM-pekavm)** <br> Station monitor for tram and bus system in Poznań.
+
 - **[MMM-pihole-stats by SheyaBernstein](https://github.com/sheyabernstein/MMM-pihole-stats)** <br> Display stats from Pi-Hole DNS ad blocking.
 
 - **[phone-notification-mirror by ronny3050](https://github.com/ronny3050/phone-notification-mirror)** <br> Displays and alerts mirror users on new phone notifications.
