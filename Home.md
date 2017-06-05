@@ -280,6 +280,10 @@ The following modules are created by their respective authors:
 
 - **[MMM-Wunderlist by PaViRo](https://github.com/paviro/MMM-Wunderlist)** <br> Displays your Wunderlist todos on your mirror ...
 
+- ***[MMM-YrNow by Yr](https://github.com/Yr/MMM-YrNow) <br> The official Yr Nowcast module for MagicMirror², which displays data from [Yr](http://yr.no). Nowcast data is only available for some Norwegian locations covered by the Norwegian weather radars. Yr is a weather service from the Norwegian Broadcasting Corporation and the Norwegian Meteorological Institute.
+
+- ***[MMM-YrThen by fmandal](https://github.com/fmandal/MMM-YrThen) <br> Displays weather forecast from [Yr](http://yr.no). Yr is a weather service from the Norwegian Broadcasting Corporation and the Norwegian Meteorological Institute.
+
 
 
 
