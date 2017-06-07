@@ -18,6 +18,8 @@ Install _unclutter_:
 ````
 sudo apt-get install unclutter
 ````
+Create the .xinitrc script to run the tool.  See https://wiki.archlinux.org/index.php/Unclutter
+
 ***
 __version 1 only__
 ## Disabling the screensaver
