@@ -34,8 +34,11 @@ To install 3rd party or your own custom modules just follow these steps:
 
 to the list of modules. You can look at the default modules for examples and further details can be found on the main readme.
 
+## 3rd party module authors
+There is always a need for more modules.  Check out the forums to see what people are requesting. If you've created an module, feel free to edit this page and add your module to the list. 
+
 ## 3rd party modules (sorted from a-z):
-The following modules are created by their respective authors:
+The following modules are created by their respective authors. 
 
 - **[MagicMirror-Module-Template](https://github.com/roramirez/MagicMirror-Module-Template)**<br>  Module to help developers to start building their own modules for the MagicMirror.
 
