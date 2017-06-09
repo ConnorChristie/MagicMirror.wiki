@@ -167,6 +167,8 @@ See how we look - from 1,000,000 miles away!
 
 - **[MMM-json-feed by amcolash](https://github.com/amcolash/MMM-json-feed)** <br> Display data from any JSON source.
 
+- **[MMM-JSONStatusChecker by shbatm](https://github.com/shbatm/MMM-JSONStatusChecker)** <br> Display a True/False status from any JSON source (e.g. VPN Connected/Disconnected).
+
 - **[MMM-jokes by pvyParts](https://github.com/pvyParts/MMM-jokes)** <br> A module to load random jokes from the web.
 
 - **[MMM-KeyBindings by shbatm](https://github.com/shbatm/MMM-KeyBindings)** <br> A module for getting bluetooth remote control and keyboard inputs
