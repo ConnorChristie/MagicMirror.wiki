@@ -152,7 +152,7 @@ See how we look - from 1,000,000 miles away!
 
 - **[iFrame by desertblade](https://github.com/desertblade/iFrame)** <br> A simple way to add an iFrame of any web content to your MagicMirror.  Seem to be abandoned. 
 
-- **[MMM-iFrame by alberttwong](https://github.com/alberttwong/MMM-iFrame)** <br> A simple way to add an iFrame of any web content to your MagicMirror.  Supports mutiple URLs and will rotate between them.  Works for streaming webcams like Nest Cam and D-Link Cameras.
+- **[MMM-iFrame by alberttwong](https://github.com/alberttwong/MMM-iFrame)** <br> A simple way to add an iFrame of any web content to your MagicMirror.  Supports multiple URLs and will rotate between them.  Works with static pages or streams like Nest Cam, D-Link Cameras, Twitch.tv, YouTube and more.
 
 - **[MMM-Instagram by kapsolas](http://bit.ly/MMM-Instagram)** <br> A module load the images from a users Instagram feed. The images are displayed on the mirror and animated; it requires an API_KEY
 
