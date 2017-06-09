@@ -165,6 +165,8 @@ See how we look - from 1,000,000 miles away!
 
 - **[MMM-IPCam by RedNax67](https://github.com/RedNax67/MMM-IPCam)** <br> Display ipcam feed on MagicMirror.
 
+- **[MMM-ISY by shbatm](https://github.com/shbatm/MMM-ISY)** <br> Display status of lights and variables on a floor plan connected to an ISY-994i Device.
+
 - **[MMM-json-feed by amcolash](https://github.com/amcolash/MMM-json-feed)** <br> Display data from any JSON source.
 
 - **[MMM-JSONStatusChecker by shbatm](https://github.com/shbatm/MMM-JSONStatusChecker)** <br> Display a True/False status from any JSON source (e.g. VPN Connected/Disconnected).
