@@ -203,6 +203,16 @@ See how we look - from 1,000,000 miles away!
 
 - **[MMM-mvgmunich by mrVragec](https://github.com/mrVragec/MMM-mvgmunich)** <br> Displays the public transport information for Munich - Germany.
 
+- **[MMM-MyCalendar by Jeff Clarke](https://github.com/jclarke0000/MMM-MyCalendar)** <br> Same functionality as the default Calendar app but different display formatting.
+
+- **[MMM-MyCommute by Jeff Clarke](https://github.com/jclarke0000/MMM-MyCommute)** <br> Displays your commute times to several destinations.  Highly configurable.
+
+- **[MMM-MyTTC by Jeff Clarke](https://github.com/jclarke0000/MMM-MyTTC)** <br> Displays Toronto Transit schedule for your selected routes and stops.
+
+- **[MMM-MyWasteCollection by Jeff Clarke](https://github.com/jclarke0000/MMM-MyWasteCollection)** <br> Displays your schedule for Toronto curb-side waste collection.
+
+- **[MMM-MyWeather by Jeff Clarke](https://github.com/jclarke0000/MMM-MyWeather)** <br> Fork of MMM-WunderGround, with a few more display options and slightly different formatting.
+
 - **[MMM-nagios by qistoph](https://github.com/qistoph/MMM-nagios)** <br> A Magic Mirror Module for Nagios.
 
 - **[MMM-nasaastropic by nebulx29](https://github.com/nebulx29/MMM-nasaastropic)** <br> A Magic Mirror Module displaying NASA's astronomy picture of the day.
