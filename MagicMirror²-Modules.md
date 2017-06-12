@@ -395,6 +395,8 @@ See how we look - from 1,000,000 miles away!
 
 - **[MMM-Wunderlist-Enhanced by DaveRicher](https://github.com/funsocietyirc/MMM-Wunderlist-Enhanced)** <br> A modified MMM-Wunderlist that allows you to create sub groupings using multiple lists...
 
+- **[MMM-YouLess by QNimbus](https://github.com/QNimbus/MMM-YouLess)** <br> This module reads from a YouLess energy meter in your network to display realtime energy usage information.
+
 - **[MMM-YrNow by Yr](https://github.com/Yr/MMM-YrNow)** <br> The official Yr Nowcast module for MagicMirror², which displays data from [Yr](http://yr.no). Nowcast data is only available for some Norwegian locations covered by the Norwegian weather radars. Yr is a weather service from the Norwegian Broadcasting Corporation and the Norwegian Meteorological Institute.
 
 - **[MMM-YrThen by fmandal](https://github.com/fmandal/MMM-YrThen)** <br> Displays weather forecast from [Yr](http://yr.no). Yr is a weather service from the Norwegian Broadcasting Corporation and the Norwegian Meteorological Institute.
