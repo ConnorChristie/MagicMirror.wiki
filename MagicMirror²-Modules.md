@@ -287,6 +287,8 @@ See how we look - from 1,000,000 miles away!
 
 - **[MMM-RSS-FEED by taolanoz](https://github.com/Taolanoz/MMM-RSS-FEED)** <br>  Display any RSS feed
 
+- **[MMM-RTSPStream by shbatm](https://github.com/shbatm/MMM-RTSPStream)** <br> Show RTSP video stream(s) from one or more security cameras.
+
 - **[MMM-Ruter by CatoAntonsen](https://github.com/CatoAntonsen/MMM-Ruter)** <br> Display public transport information for Oslo and Akershus in Norway
 
 - **[MMM-ScottishPremierLeague by fewieden](https://github.com/fewieden/MMM-ScottishPremierLeague)** <br> Display scottish premiere league standings.
