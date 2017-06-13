@@ -209,7 +209,7 @@ See how we look - from 1,000,000 miles away!
 
 - **[MMM-MyTTC by Jeff Clarke](https://github.com/jclarke0000/MMM-MyTTC)** <br> Displays Toronto Transit schedule for your selected routes and stops.
 
-- **[MMM-MyWasteCollection by Jeff Clarke](https://github.com/jclarke0000/MMM-MyWasteCollection)** <br> Displays your schedule for Toronto curb-side waste collection.
+- **[MMM-MyWastePickup by Jeff Clarke](https://github.com/jclarke0000/MMM-MyWastePickup)** <br> Displays your schedule for Toronto curb-side waste collection.
 
 - **[MMM-MyWeather by Jeff Clarke](https://github.com/jclarke0000/MMM-MyWeather)** <br> Fork of MMM-WunderGround, with a few more display options and slightly different formatting.
 
