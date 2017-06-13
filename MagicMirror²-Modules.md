@@ -213,6 +213,8 @@ See how we look - from 1,000,000 miles away!
 
 - **[MMM-MyWeather by Jeff Clarke](https://github.com/jclarke0000/MMM-MyWeather)** <br> Fork of MMM-WunderGround, with a few more display options and slightly different formatting.
 
+- **[MMM-NASA by Mykle1](https://github.com/mykle1/MMM-NASA)** <br> Stunning imagery and information about your universe. Choose from a host of categories. Looks amazing on your mirror!
+
 - **[MMM-nagios by qistoph](https://github.com/qistoph/MMM-nagios)** <br> A Magic Mirror Module for Nagios.
 
 - **[MMM-nasaastropic by nebulx29](https://github.com/nebulx29/MMM-nasaastropic)** <br> A Magic Mirror Module displaying NASA's astronomy picture of the day.
