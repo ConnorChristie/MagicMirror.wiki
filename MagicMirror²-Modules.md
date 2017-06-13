@@ -103,6 +103,8 @@ See how we look - from 1,000,000 miles away!
 
 - **[MMM-Events by Mykle1](https://github.com/mykle1/MMM-Events)** <br> Upcoming events in your city. Concerts, Performances, Comedy Shows, Sporting Events, Theatre, Exhibits, Art Galleries, Museums, Festivals, Food & Drink and many more.
 
+- **[MMM-EyeCandy by Mykle1](https://github.com/mykle1/MMM-EyeCandy)** <br> Add some EyeCandy to your mirror. You can even choose your own local images or internet images.
+
 - **[MMM-FAA-Delay by nigel-daniels](https://github.com/nigel-daniels/MMM-FAA-Delay)** <br> Display information published by the FAA on delays and weather conditions at some US airports.
 
 - **[MMM-Facial-Recognition by PaViRo](https://github.com/paviro/MMM-Facial-Recognition)** <br> Facial recognition and module swapping based on the current user ...
