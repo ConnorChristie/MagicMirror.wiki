@@ -101,7 +101,7 @@ See how we look - from 1,000,000 miles away!
 
 - **[email-mirror by ronny3050](https://github.com/ronny3050/email-mirror)** <br> Display incoming emails.
 
-- **[MMM-Events by Mykle1](https://github.com/mykle1/MMM-Events)** <br> Concerts, Performances, Comedy Shows, Sporting Events, Theatre, Exhibits, Art Galleries, Museums, Festivals, Food & Drink and many more.
+- **[MMM-Events by Mykle1](https://github.com/mykle1/MMM-Events)** <br> Upcoming events in your city. Concerts, Performances, Comedy Shows, Sporting Events, Theatre, Exhibits, Art Galleries, Museums, Festivals, Food & Drink and many more.
 
 - **[MMM-FAA-Delay by nigel-daniels](https://github.com/nigel-daniels/MMM-FAA-Delay)** <br> Display information published by the FAA on delays and weather conditions at some US airports.
 
