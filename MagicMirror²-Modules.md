@@ -219,6 +219,8 @@ See how we look - from 1,000,000 miles away!
 
 - **[MMM-nasaastropic by nebulx29](https://github.com/nebulx29/MMM-nasaastropic)** <br> A Magic Mirror Module displaying NASA's astronomy picture of the day.
 
+- **[MMM-NEO by Mykle1](https://github.com/mykle1/MMM-NEO)** <br> Near Earth Objects passing by our planet this week. Be afraid. Be VERY afraid!
+
 - **[MMM-Nest by Mochman](https://github.com/mochman/MMM-Nest)** <br> A Magic Mirror Module for the Nest Thermostat.
 
 - **[MMM-NesteBussAtB by ottopaulsen](https://github.com/ottopaulsen/MMM-NesteBussAtB)** <br> A Magic Mirror Module that shows how many minutes until the next bus(es) goes from given bus stops.
