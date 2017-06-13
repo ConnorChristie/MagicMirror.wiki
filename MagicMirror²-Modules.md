@@ -341,6 +341,8 @@ See how we look - from 1,000,000 miles away!
 
 - **[MMM-temp-ds18b20 by Thlb](https://github.com/Thlb/MMM-temp-ds18b20)** <br> Display DS18B20 sensor's temperature on your MagicMirror.
 
+- **[MMM-TFL-Arrivals](https://github.com/ryck/MMM-TFL-Arrivals)** <br> This module gets real time arrival predictions for specifc stops using the TfL API.
+
 - **[MMM-Todoist by CBrooker](https://github.com/cbrooker/MMM-Todoist)** <br> Displays your todos from Todoist on  your MagicMirror.
 
 - **[MMM-Toon by MichMich](https://github.com/MichMich/MMM-Toon)** <br> A Magic Mirror Module for the Toon Thermostat.
