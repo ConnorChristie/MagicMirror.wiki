@@ -167,6 +167,8 @@ See how we look - from 1,000,000 miles away!
 
 - **[MMM-ISY by shbatm](https://github.com/shbatm/MMM-ISY)** <br> Display status of lights and variables on a floor plan connected to an ISY-994i Device.
 
+- **[MMM-JEOPARDY by Mykle1](https://github.com/mykle1/MMM-JEOPARDY)** <br> Spanning more than 40 years, the widely popular game show comes to your Magic Mirror. With more than 156,800 clues and answers from the show.
+
 - **[MMM-json-feed by amcolash](https://github.com/amcolash/MMM-json-feed)** <br> Display data from any JSON source.
 
 - **[MMM-JSONStatusChecker by shbatm](https://github.com/shbatm/MMM-JSONStatusChecker)** <br> Display a True/False status from any JSON source (e.g. VPN Connected/Disconnected).
