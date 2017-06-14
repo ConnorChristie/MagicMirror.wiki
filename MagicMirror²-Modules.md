@@ -189,6 +189,8 @@ See how we look - from 1,000,000 miles away!
 
 - **[MMM-max by mirko3000](https://github.com/mirko3000/MMM-max)** <br> Displays the status of you MAX! radiator thermostats via the MAX! cube gateway.
 
+- **[MMM-MBTA by edward-shen](https://github.com/edward-shen/MMM-MBTA)** <br> Displays information about a Massachusetts Bay Transportation Authority (MBTA) station, including upcoming arrivals and alerts and warnings.
+
 - **[MMM-meteoblueCurrent by Bangee44](https://github.com/Bangee44/MMM-meteoblueCurrent)** <br> Display current weather based on the Meteoblue.com API.
 
 - **[MMM-MirrorMirrorOnTheWall by joanaz](https://github.com/joanaz/MMM-MirrorMirrorOnTheWall)** <br> Alexa voice control to show/hide modules, search for images or Youtube video, and display them with the search term on the mirror.
