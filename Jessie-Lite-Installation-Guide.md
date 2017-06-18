@@ -134,7 +134,7 @@ Go to lightdm.conf:
 
 `sudo nano /etc/lightdm/lightdm.conf`
 
-add the following lines:
+add the following line below [SeatDefaults]:
 
 `xserver-command=X -s 0 -dpms`
 
