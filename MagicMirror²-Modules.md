@@ -255,6 +255,8 @@ See how we look - from 1,000,000 miles away!
 
 - **[MMM-page-indicator by edward-shen](https://github.com/edward-shen/MMM-page-indicator)** <br> A helper module to display what page you're on. Intended to be used with other modules that rotate out modules.
 
+- **[MMM-pages by edward-shen](https://github.com/edward-shen/MMM-page-indicator)** <br> A module that allows you to rotate out pages of modules!
+
 - **[MMM-Paris-RATP-PG by da4throux](https://github.com/da4throux/MMM-Paris-RATP-PG)** <br> time to the next buses, metros, rers & tramways leaving a list stations for Paris (RATP), along with the traffic status for selected lines, along with Velib stations availability for bikes or spaces, and the trend over a day.
 
 - **[MMM-pihole-stats by SheyaBernstein](https://github.com/sheyabernstein/MMM-pihole-stats)** <br> Display stats from Pi-Hole DNS ad blocking.
