@@ -281,6 +281,8 @@ See how we look - from 1,000,000 miles away!
 
 - **[MMM-PublicTransportBerlin by deg0nz](https://github.com/deg0nz/MMM-PublicTransportBerlin)** <br> Display departures for public transport in Berlin and Brandenburg (Covers VBB Area).
 
+- **[MMM-PublicTransportDB by olexs](https://github.com/olexs/MMM-PublicTransportDB)** <br> Display departures for public transport in Germany using db-hafas data (Deutsche Bahn). Includes most local networks with buses, trams etc., however will less details than other modules that use local network APIs directly (e.g. RMV has no real-time delay data, only scheduled departures).
+
 - **[MMM-RandomPhoto by diego-vieira](https://github.com/diego-vieira/MMM-RandomPhoto)** <br> A module that will load a random photo from an URL.
 
 - **[MMM-RandomQuranAyah by Slamet PS](https://github.com/slametps/MMM-RandomQuranAyah)** <br> Display ayah/verse of Qur'an randomly.
