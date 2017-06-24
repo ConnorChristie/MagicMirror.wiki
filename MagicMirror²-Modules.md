@@ -249,6 +249,8 @@ See how we look - from 1,000,000 miles away!
 
 - **[MMM-OlympicGames by fewieden](https://github.com/fewieden/MMM-OlympicGames)** <br> Displays the medals for olympic games in Rio.
 
+- **[MMM-OnScreenMenu by shbatm](https://github.com/shbatm/MMM-OnScreenMenu)** <br> Simple On-Screen Menu for controlling the MagicMirror²
+
 - **[MMM-openhabfloorplan by paphko](https://github.com/paphko/mmm-openhabfloorplan)** <br> Show lights and window states on a floorplan of an openhab server.
 
 - **[MMM-OpenTherm by RedNax67](https://github.com/RedNax67/MMM-OpenTherm)** <br> Display information from your OpenTherm gateway.
