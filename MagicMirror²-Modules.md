@@ -101,6 +101,8 @@ See how we look - from 1,000,000 miles away!
 
 - **[email-mirror by ronny3050](https://github.com/ronny3050/email-mirror)** <br> Display incoming emails.
 
+- **[MMM-ethereum by Deathrid3r747](https://github.com/Deathrid3r747/MMM-ethereum)** <br> Display ticker with ethereum USD price
+
 - **[MMM-Events by Mykle1](https://github.com/mykle1/MMM-Events)** <br> Upcoming events in your city. Concerts, Performances, Comedy Shows, Sporting Events, Theatre, Exhibits, Art Galleries, Museums, Festivals, Food & Drink and many more.
 
 - **[MMM-EyeCandy by Mykle1](https://github.com/mykle1/MMM-EyeCandy)** <br> Add some EyeCandy to your mirror. You can even choose your own local images or internet images.
