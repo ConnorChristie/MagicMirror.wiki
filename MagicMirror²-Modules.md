@@ -70,6 +70,8 @@ The following modules are created by their respective authors.
 
 - **[camera by alexyak](https://github.com/alexyak/camera)** <br> Display a webcamera video feed.
 
+- **[MMM-CARDS by Mykle1](https://github.com/mykle1/MMM-CARDS)** <br> Play 5 Card Stud Poker against your mirror.
+
 - **[MMM-Carousel by barnabycolby](https://github.com/barnabycolby/MMM-Carousel)** <br> Rotate modules, to save space on screen.
 
 - **[MMM-chromecast by flo80](https://github.com/flo80/MMM-chromecast)** <br> A module to directly cast from the MagicMirror server to a chromecast.
