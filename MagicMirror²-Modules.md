@@ -323,6 +323,8 @@ See how we look - from 1,000,000 miles away!
 
 - **[MMM-SimpleLogo by frdteknikelektro](https://github.com/frdteknikelektro/MMM-SimpleLogo)** <br> Simply displays logo with local image file path or url.
 
+- **[MMM-SL-PublicTransport by boghammar](https://github.com/boghammar/MMM-SL-PublicTransport)** <br> Display public transport in Stockholm/**Sweden**.
+
 - **[MMM-SmokedMirror by Santanachia](https://github.com/Santanachia/MMM-SmokedMirror)** <br> Air pollution in Polish cities.
 
 - **[Snow by nhubbard](https://github.com/nhubbard/MagicPlugins/tree/master/snow)** <br> Get your festive on. Put snow in the background for winter or anti burn-in purposes... your family won't know the difference.
