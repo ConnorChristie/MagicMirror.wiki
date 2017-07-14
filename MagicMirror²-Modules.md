@@ -351,6 +351,8 @@ See how we look - from 1,000,000 miles away!
 
 - **[MMM-Stock by hakanmhmd](https://github.com/hakanmhmd/MMM-Stock)** <br> Displays current stock prices of companies using YAHHO FINANCE API...
 
+- **[MMM-StorH by SkogDev](https://github.com/SkogDev/MMM-StorH)** <br> A shopping list module for users of the StorH app.
+
 - **[MMM-Strava by ian](https://github.com/ianperrin/MMM-Strava)** <br> A module that displays your activity data from [Strava.com](https://www.strava.com).
 
 - **[MMM-Swipe by mochman](https://github.com/mochman/MMM-Swipe)** <br> Uses 2 HC-SR04 ultrasonic sensors to determing hand position to produce a "Swipe Left", "Swipe Right", or "Press".
