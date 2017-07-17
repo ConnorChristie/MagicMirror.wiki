@@ -101,6 +101,8 @@ The following modules are created by their respective authors.
 - **[MMM-EARTH by Mykle1](https://github.com/mykle1/MMM-EARTH)** <br> Watch the sunlit side of Earth as it rotates.
 See how we look - from 1,000,000 miles away!
 
+- **[MMM-EasyPix by Mykle1](https://github.com/mykle1/MMM-EasyPix)** <br> The easiest way to show pictures on your mirror.
+
 - **[MMM-EFA-departures](https://github.com/Dom1n1c/MMM-EFA-departures)** <br> Station monitor for local transport companies using the EFA system.
 
 - **[email-mirror by ronny3050](https://github.com/ronny3050/email-mirror)** <br> Display incoming emails.
