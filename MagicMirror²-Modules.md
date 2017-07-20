@@ -271,6 +271,8 @@ See how we look - from 1,000,000 miles away!
 
 - **[MMM-Paris-RATP-PG by da4throux](https://github.com/da4throux/MMM-Paris-RATP-PG)** <br> time to the next buses, metros, rers & tramways leaving a list stations for Paris (RATP), along with the traffic status for selected lines, along with Velib stations availability for bikes or spaces, and the trend over a day.
 
+- **[MMM-pekavm by ytmytm](https://github.com/ytmytm/MMM-pekavm)** <br> Station monitor for tram and bus system in Poznań.
+
 - **[MMM-pihole-stats by SheyaBernstein](https://github.com/sheyabernstein/MMM-pihole-stats)** <br> Display stats from Pi-Hole DNS ad blocking.
 
 - **[phone-notification-mirror by ronny3050](https://github.com/ronny3050/phone-notification-mirror)** <br> Displays and alerts mirror users on new phone notifications.
