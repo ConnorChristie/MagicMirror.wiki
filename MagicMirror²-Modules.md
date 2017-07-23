@@ -54,6 +54,8 @@ The following modules are created by their respective authors.
 
 - **[MMM-Astrology by Cowboysdude](https://github.com/cowboysdude/MMM-Astrology)** <br> Displays daily, weekly or monthly horoscopes for MM2.
 
+- **[MMM-ATM by Mykle1](https://github.com/mykle1/MMM-ATM)** <br> Another Trivia Module? Really?.
+
 - **[MMM-aviationwx by stuloh](https://github.com/stuloh/MMM-aviationwx)** <br> Display aviation weather (METAR) and FAA delay data for continental U.S. airports.
 
 - **[MMM-bergfex.at by nebulx](https://github.com/nebulx29/MMM-bergfex)** <br> Displays snow reports from bergfex.at
