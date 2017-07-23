@@ -269,8 +269,6 @@ See how we look - from 1,000,000 miles away!
 
 - **[MMM-OsloCityBike by TobbenTM](https://github.com/TobbenTM/MMM-OsloCityBike)** <br> Shows nearby CityBike stations in Oslo, and the number of bikes available at each.
 
-- **[MMM-page-greeting by kewisch](https://github.com/kewisch/MMM-page-greeting)** <br> A helper module to greet the user identified by the page they are on. Intended to be used the [MMM-pages](https://github.com/edward-shen/MMM-page-indicator) module.
-
 - **[MMM-page-indicator by edward-shen](https://github.com/edward-shen/MMM-page-indicator)** <br> A helper module to display what page you're on. Intended to be used with other modules that rotate out modules.
 
 - **[MMM-pages by edward-shen](https://github.com/edward-shen/MMM-page-indicator)** <br> A module that allows you to rotate out pages of modules!
