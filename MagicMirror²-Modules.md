@@ -169,6 +169,8 @@ See how we look - from 1,000,000 miles away!
 
 - **[MMM-iFrame by alberttwong](https://github.com/alberttwong/MMM-iFrame)** <br> A simple way to add an iFrame of any web content to your MagicMirror.  Supports multiple URLs and will rotate between them.  Works with static pages or streams like Nest Cam, D-Link Cameras, Twitch.tv, YouTube and more.
 
+- **[MMM-IndoorTemp by sebastianhodapp](https://github.com/sebastianhodapp/MMM-IndoorTemp)** <br> The module emits the notification "INDOOR_TEMPERATURE" to display the indoor temperature received via a subscribed MQTT topic in the default [Current Weather module](https://github.com/MichMich/MagicMirror/tree/develop/modules/default/currentweather).
+
 - **[MMM-Instagram by kapsolas](http://bit.ly/MMM-Instagram)** <br> A module load the images from a users Instagram feed. The images are displayed on the mirror and animated; it requires an API_KEY
 
 - **[internet-monitor by ronny3050](https://github.com/ronny3050/internet-monitor)** <br> Display internet statistics such as strength and speed information.
