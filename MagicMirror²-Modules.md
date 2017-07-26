@@ -195,7 +195,7 @@ See how we look - from 1,000,000 miles away!
 
 - **[MMM-KVV by yo-less](https://github.com/yo-less/MMM-KVV)** <br> Station monitor for the Karlsruhe/Germany local transport (KVV) bus, tram and train system.
 
-- **[MMM-Launch by Mykle1](https://github.com/mykle1/MMM-Launch)** <br> Ever wonder just how often mankind is launching things into space? On a daily basis. Often, several times a day! Don’t believe it? Neither did I.
+- **[MMM-Launch by Mykle1](https://github.com/mykle1/MMM-Launch)** <br> Ever wonder just how often mankind is launching things into space? Once a year? Twice? WRONG! On a daily basis. Often, several times a day! Don’t believe it? Neither did I.
 
 - **[MMM-LocalTransport by CFenner](https://github.com/CFenner/MMM-LocalTransport)** <br> Display the next public transport connections for a certain route.
 
