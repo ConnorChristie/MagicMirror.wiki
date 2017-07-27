@@ -139,6 +139,8 @@ See how we look - from 1,000,000 miles away!
 
 - **[MMM-Globe by LukeSkywalker92](https://github.com/LukeSkywalker92/MMM-Globe)** <br> Displays live image of our planet.
 
+- **[MMM-GoogleAssistant by gauravsacc](https://github.com/gauravsacc/MMM-GoogleAssistant)** <br> Google Assistant integration using python library. Activated using hotword 'Ok Google'
+
 - **[MMM-googlemaps by sp4ceman](https://github.com/sp4ceman/MMM-googlemaps)** <br> Displays a google map of an origin and destination
 
 - **[MMM-GPSWeather by mochman](https://github.com/mochman/MMM-GPSWeather)** <br> Display weather from a self-updated GPS Location.
