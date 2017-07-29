@@ -153,6 +153,8 @@ See how we look - from 1,000,000 miles away!
 
 - **[MMM-History by Cowboysdude](https://github.com/cowboysdude/MMM-History)** <br> Displays History that happened on today's date.
 
+- **[MMM-Hive](https://github.com/flick116/MMM-Hive)** <br> Displays Hive (British Gas) inside / outside temperature.
+
 - **[MMM-horoscope](https://github.com/morozgrafix/MMM-horoscope)** <br> Displays Daily Horoscope.
 
 - **[MMM-HTTPRequestDisplay by Eunanibus](https://github.com/Eunanibus/MMM-HTTPRequestDisplay)** <br> Display XML data from a HTTP response.
