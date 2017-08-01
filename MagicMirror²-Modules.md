@@ -205,6 +205,8 @@ See how we look - from 1,000,000 miles away!
 
 - **[MMM-Lottery by Mykle1](https://github.com/mykle1/MMM-Lottery)** <br> A MagicMirror module that gives you truly random lottery numbers, coinciding with many International lotteries.
 
+- **[MMM-Lunartic by Mykle1](https://github.com/mykle1/MMM-Lunartic)** <br> Up to the minute information about our Lunar partner, with a splash of EyeCandy, to boot!
+
 - **[MMM-max by mirko3000](https://github.com/mirko3000/MMM-max)** <br> Displays the status of you MAX! radiator thermostats via the MAX! cube gateway.
 
 - **[MMM-MBTA by edward-shen](https://github.com/edward-shen/MMM-MBTA)** <br> Displays information about a Massachusetts Bay Transportation Authority (MBTA) station, including upcoming arrivals and alerts and warnings.
