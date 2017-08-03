@@ -375,6 +375,8 @@ See how we look - from 1,000,000 miles away!
 
 - **[MMM-swisstransport by Bangee44](https://github.com/Bangee44/MMM-swisstransport)** <br> Display train departures from your favourit trainstation.
 
+- **[MMM-PublicTransportVVO](https://github.com/ChristianGeie/MMM-PublicTransportVVO)** <br> Display live departures from public passenger transport service of the 'Verkehrsverbund Oberelbe' (VVO).
+
 - **[MMM-synology-ds by Thlb](https://github.com/Thlb/MMM-synology-ds)** <br> Display Synology Download Station tasks on your MagicMirror.
 
 - **[MMM-syslog by paviro](https://github.com/paviro/MMM-syslog)** <br> API for sending notifications to your mirror.
