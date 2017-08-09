@@ -1,6 +1,6 @@
 ### Jump to:
 - [Default Modules](#default-modules)
-- [3rd Party Modules](#3rd-party-modules-sorted-from-a-z)
+- [3rd Party Modules](#3rd-party-modules)
 
 ## Default modules:
 The following modules are installed by default.
@@ -37,7 +37,7 @@ to the list of modules. You can look at the default modules for examples and fur
 ## 3rd party module authors
 There is always a need for more modules.  Check out the forums to see what people are requesting. If you've created an module, feel free to edit this page and add your module to the list. 
 
-## 3rd party modules (sorted from a-z):
+## 3rd party modules:
 The following modules are created by their respective authors. 
 
 ### Development / Core MagicMirror
