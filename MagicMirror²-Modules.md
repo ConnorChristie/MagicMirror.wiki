@@ -165,6 +165,7 @@ The following modules are created by their respective authors.
 |[MMM-awesome-alexa](https://github.com/dolanmiu/MMM-awesome-alexa) |dolanmiu |Easy, hands free Amazon Alexa integration; activated, simply by saying "Alexa".|
 |[MMM-Callmonitor-Current-Call](https://github.com/paviro/MMM-Callmonitor-Current-Call) |PaViRo |Extension for [MMM-FRITZ-Box-Callmonitor](https://github.com/paviro/MMM-FRITZ-Box-Callmonitor) (Displays the currently active call)|
 |[MMM-chromecast](https://github.com/flo80/MMM-chromecast) |flo80 |A module to directly cast from the MagicMirror server to a chromecast.|
+|[MMM-EmbedYoutube](https://github.com/nitpum/MMM-EmbedYoutube) |nitpum |Embed youtube video.|
 |[MMM-fitbit](https://github.com/SVendittelli/MMM-fitbit) |SVendittelli |Display your Fitbit statistics.|
 |[MMM-FreeBox-Monitor](https://github.com/tataille/MMM-FreeBox-Monitor) |tataille |Display data from your FreeBox v6 server (Revolution) from the french ISP free.|
 |[MMM-FRITZ-Box-Callmonitor](https://github.com/paviro/MMM-FRITZ-Box-Callmonitor) |PaViRo |FRITZ!Box Callmonitor (Display an alert when someone is calling and offers a call history...)|
