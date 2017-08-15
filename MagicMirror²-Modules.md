@@ -163,6 +163,7 @@ The following modules are created by their respective authors.
 |[MMM-AlarmClock](https://github.com/fewieden/MMM-AlarmClock ) |fewieden |Alarm Clock Module for MagicMirror2. (touch and non-touch)|
 |[MMM-Alexa](https://github.com/sakirtemel/MMM-alexa) |sakirtemel |Amazon Alexa integration with using Javascript only.|
 |[MMM-awesome-alexa](https://github.com/dolanmiu/MMM-awesome-alexa) |dolanmiu |Easy, hands free Amazon Alexa integration; activated, simply by saying "Alexa".|
+|[MMM-CalendarExt](https://github.com/eouia/MMM-CalendarExt) |eouia |Extended calendar and event view. |
 |[MMM-Callmonitor-Current-Call](https://github.com/paviro/MMM-Callmonitor-Current-Call) |PaViRo |Extension for [MMM-FRITZ-Box-Callmonitor](https://github.com/paviro/MMM-FRITZ-Box-Callmonitor) (Displays the currently active call)|
 |[MMM-chromecast](https://github.com/flo80/MMM-chromecast) |flo80 |A module to directly cast from the MagicMirror server to a chromecast.|
 |[MMM-EmbedYoutube](https://github.com/nitpum/MMM-EmbedYoutube) |nitpum |Embed youtube video.|
@@ -238,6 +239,7 @@ The following modules are created by their respective authors.
 |[MMM-CARDS](https://github.com/mykle1/MMM-CARDS) |Mykle1 |Play 5 Card Stud Poker against your mirror.|
 |[MMM-Clash-Royale](https://github.com/ianperrin/MMM-Clash-Royale) |ian |A module that displays random Clash Royale decks.|
 |[MMM-Cocktails](https://github.com/mykle1/MMM-Cocktails) |Mykle1 |How to make all kinds of mixed drinks - Instructions, ingredients and images. For MagicMirror²|
+|[MMM-DropboxWallpaper](https://github.com/eouia/MMM-DropboxWallpaper)|eouia | Show photos from `Dropbox` as wallpaper|
 |[MMM-EARTH](https://github.com/mykle1/MMM-EARTH) |Mykle1 |Watch the sunlit side of Earth as it rotates.|
 |[MMM-EasyPix](https://github.com/mykle1/MMM-EasyPix) |Mykle1 |The easiest way to show pictures on your mirror.|
 |[MMM-Events](https://github.com/mykle1/MMM-Events) |Mykle1 |Upcoming events in your city. Concerts, Performances, Comedy Shows, Sporting Events, Theatre, Exhibits, Art Galleries, Museums, Festivals, Food & Drink and many more.|
@@ -285,6 +287,7 @@ The following modules are created by their respective authors.
 |[random_quotes](https://github.com/KirAsh4/random_quotes/) |KirAsh4 |Display random quotes from brainyquote.|
 |[Snow](https://github.com/nhubbard/MagicPlugins/tree/master/snow) |nhubbard |Get your festive on. Put snow in the background for winter or anti burn-in purposes... your family won't know the difference.|
 |[twitControl](https://github.com/Blastitt/twitControl) |Blastitt |Display your Twitter feed.|
+|[worldclock](https://github.com/eouia/worldclock) |eouia |Display local time of several locations.|
 
 ## Create your own module
 If you want to build your own modules, check out the [MagicMirror² Module Development Documentation](https://github.com/MichMich/MagicMirror/tree/develop/modules).   When you're done, just edit this page and add your module to the list!
