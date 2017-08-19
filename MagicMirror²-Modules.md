@@ -280,6 +280,7 @@ The following modules are created by their respective authors.
 |[MMM-soccer](https://github.com/fewieden/MMM-soccer) |fewieden |A module that displays standings from European Soccer (Football) leagues. (optional voice-control)|
 |[MMM-SpotifyConnectUI](https://github.com/CatoAntonsen/MMM-SpotifyConnectUI) |CatoAntonsen |Display information from Spotify Connect e.g. cover, artist and track information.|
 |[MMM-teamspeak3](https://github.com/Thlb/MMM-teamspeak3) |Thlb |Display client list of a Teamspeak3 server on your MagicMirror.|
+|[MMM-Trakt](https://github.com/Kiina/MMM-trakt) |Kiina | A module to display your upcoming Shows from your [trakt.tv](https://trakt.tv) account.|
 |[MMM-TweetsByTimelineOrList](https://github.com/AdamMoses-GitHub/MMM-TweetsByTimelineOrList) |AdamMoses-GitHub |Displays tweets a few at a time from a user's home timeline or list.|
 |[MMM-TwitterTrendsByPlace](https://github.com/AdamMoses-GitHub/MMM-TwitterTrendsByPlace) |AdamMoses-GitHub |Displays the Twitter Trending Topics for a given place or city, as well as showing the tweet volume for each topic.|
 |[planetrise](https://github.com/croxis/planetrise) |croxis |Display the rise and set times of the planets.|
