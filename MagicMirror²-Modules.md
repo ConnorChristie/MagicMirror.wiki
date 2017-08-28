@@ -110,6 +110,7 @@ The following modules are created by their respective authors.
 |[MMM-UKLiveBusStopInfo](https://github.com/nwootton/MMM-UKLiveBusStopInfo) |nwootton |This module displays LIVE UK information about a specific bus stop and the routes that serve it.|
 |[MMM-UKNationalRail](https://github.com/nwootton/MMM-UKNationalRail) |nwootton |This module displays LIVE UK National Rail train arrivals & departures from a specified station.|
 |[MMM-vvsDeparture](https://github.com/niklaskappler/MMM-vvsDeparture) |niklaskappler |Display departures for public transport in Stuttgart (Covers VVS Area).|
+|[MMM-AC-aseag](https://github.com/neandertaler19/MMM-AC-aseag) |neandertaler19 |Displays departures for ASEAG busses in Aachen, Germany.|
 
 ### Voice Control
 
