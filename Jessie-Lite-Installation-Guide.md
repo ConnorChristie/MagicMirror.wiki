@@ -62,7 +62,7 @@ Add the following line:
 
 `display_rotate=3`
 
-`avoid_warnings=1`
+`disable_splash=1`
 
 ## Auto Starting MagicMirror:
 
