@@ -305,6 +305,7 @@ The following modules are created by their respective authors.
 |[twitControl](https://github.com/Blastitt/twitControl) |Blastitt |Display your Twitter feed.|
 |[worldclock](https://github.com/eouia/worldclock) |eouia |Display local time of several locations.|
 |[Swiss, Bern dialect Word Clock ](https://github.com/splattner/MMM-bernwordclock) |splattner | Displays a Word Clock written in the Swiss German dialect of Bern.|
+|[MMM-Cursor](https://github.com/MarinescuEvghenii/MMM-Cursor) |MarinescuEvghenii |Display cursor when user moves mouse and hide after delay.|
 
 
 ## Create your own module
