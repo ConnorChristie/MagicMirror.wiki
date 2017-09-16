@@ -210,6 +210,8 @@ The following modules are created by their respective authors:
 
 - **[MMM-ShipmentTracking by fewieden](https://github.com/fewieden/MMM-ShipmentTracking)** <br> Display your shipment tracking status.
 
+- **[MMM-Slideshow by bryngo](https://github.com/bryngo/MMM-Slideshow)** <br> Run a simple slideshow.
+
 - **[Snow by nhubbard](https://github.com/nhubbard/MagicPlugins/tree/master/snow)** <br> Get your festive on. Put snow in the background for winter or anti burn-in purposes... your family won't know the difference.
 
 - **[MMM-soccer by fewieden](https://github.com/fewieden/MMM-soccer)** <br> A module that displays standings from European Soccer (Football) leagues.
