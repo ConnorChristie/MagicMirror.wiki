@@ -114,6 +114,7 @@ The following modules are created by their respective authors.
 |[MMM-UKNationalRail](https://github.com/nwootton/MMM-UKNationalRail) |nwootton |This module displays LIVE UK National Rail train arrivals & departures from a specified station.|
 |[MMM-vvsDeparture](https://github.com/niklaskappler/MMM-vvsDeparture) |niklaskappler |Display departures for public transport in Stuttgart (Covers VVS Area).|
 |[MMM-AC-aseag](https://github.com/neandertaler19/MMM-AC-aseag) |neandertaler19 |Displays departures for ASEAG busses in Aachen, Germany.|
+|[MMM-Luxembourg-Public-Transport](https://github.com/MarinescuEvghenii/MMM-Luxembourg-Public-Transport) | MarinescuEvghenii | Luxembourg public transport departures in real time. |
 
 ### Voice Control
 
