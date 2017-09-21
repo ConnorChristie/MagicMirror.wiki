@@ -238,6 +238,7 @@ The following modules are created by their respective authors.
 |[phone-notification-mirror](https://github.com/ronny3050/phone-notification-mirror) |ronny3050 |Displays and alerts mirror users on new phone notifications.|
 |[MMM-Cursor](https://github.com/MarinescuEvghenii/MMM-Cursor) |MarinescuEvghenii |Display cursor when user moves mouse and hide after delay.|
 |[MMM-QRCode](https://github.com/MarinescuEvghenii/MMM-QRCode) |MarinescuEvghenii |Show QRCode image of encoded text.|
+|[MMM-Chart](https://github.com/MarinescuEvghenii/MMM-Chart) |MarinescuEvghenii |Chart module. This is a simple wrapper for [Chart.js](http://www.chartjs.org/)|
 
 ### Entertainment / Misc
 
