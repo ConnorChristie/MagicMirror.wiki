@@ -227,7 +227,7 @@ The following modules are created by their respective authors.
 |[MMM-Tools](https://github.com/eouia/MMM-Tools) |eouia |Display system stats and control. With `MMM-TelegramBot` you can command screen on/off, capture screen. Asus Tinker Board also supported. |
 |[MMM-Toon](https://github.com/MichMich/MMM-Toon) |MichMich |A Magic Mirror Module for the Toon Thermostat.|
 |[MMM-Trello](https://github.com/Jopyth/MMM-Trello) |Jopyth |This module can show [Trello](https://trello.com/) cards on your mirror.|
-|[MMM-updateFromStdOut](https://github.com/MichMich/MagicMirror/tree/develop/modules) |msteinkogler |Display temperature readings from a USB DVB-T stick acting as a 433Mhz SDR, receiving input from a cheap wireless weather sensor (GT-WT-01).|
+|[MMM-updateFromStdOut](https://github.com/msteinkogler/MMM-updateFromStdOut) |msteinkogler |Display temperature readings from a USB DVB-T stick acting as a 433Mhz SDR, receiving input from a cheap wireless weather sensor (GT-WT-01).|
 |[MMM-uptimerobot](https://github.com/mrVragec/MMM-uptimerobot) |mrVragec |Display monitor data (online/offline detection) from https://uptimerobot.com/.|
 |[MMM-WatchDog](https://github.com/MichMich/MMM-WatchDog) |MichMich |Keeps an eye on your UI and quits app in case the UI crashes. If you combine this with the PM2 process manager, MM2 will automaticly restart after a UI failure.|
 |[MMM-WienerLinien](https://github.com/fewieden/MMM-WienerLinien) |fewieden |Display Public Transport timetable of Vienna/Austria.|
