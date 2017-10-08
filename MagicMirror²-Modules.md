@@ -244,6 +244,7 @@ The following modules are created by their respective authors.
 |[MMM-Cursor](https://github.com/MarinescuEvghenii/MMM-Cursor) |MarinescuEvghenii |Display cursor when user moves mouse and hide after delay.|
 |[MMM-QRCode](https://github.com/MarinescuEvghenii/MMM-QRCode) |MarinescuEvghenii |Show QRCode image of encoded text.|
 |[MMM-Chart](https://github.com/MarinescuEvghenii/MMM-Chart) |MarinescuEvghenii |Chart module. This is a simple wrapper for [Chart.js](http://www.chartjs.org/)|
+|[MMM-xiaomi](https://github.com/mirko3000/MMM-xiaomi) |mirko3000 |Integrate temperature and humidity from your xiaomi smarthome system.|
 
 ### Entertainment / Misc
 
