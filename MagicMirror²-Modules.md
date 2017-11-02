@@ -110,6 +110,7 @@ The following modules are created by their respective authors.
 |[MMM-PublicTransportVVO](https://github.com/ChristianGeie/MMM-PublicTransportVVO) |ChristianGeie |Display live departures from public passenger transport service of the 'Verkehrsverbund Oberelbe' (VVO).|
 |[MMM-RNV](https://github.com/yawnsde/MMM-RNV) |yawns |Monitor a given station in the RNV traffic network|
 |[MMM-Ruter](https://github.com/CatoAntonsen/MMM-Ruter) |CatoAntonsen |Display public transport information for Oslo and Akershus in Norway|
+|[MMM-Skyss](https://github.com/PabloDons/MMM-Skyss) |PabloDons |Based on MMM-Ruter, but for the municipality of Hordaland in Norway|
 |[MMM-SL-PublicTransport](https://github.com/boghammar/MMM-SL-PublicTransport) |boghammar |Display public transport in Stockholm/**Sweden**.|
 |[MMM-stib](https://github.com/danito/MMM-stib) |danito |Display the next transports for any given STIB (Brussel/Belgium) station.|
 |[MMM-swisstransport](https://github.com/Bangee44/MMM-swisstransport) |Bangee44 |Display train departures from your favourit trainstation.|
