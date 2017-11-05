@@ -177,6 +177,7 @@ The following modules are created by their respective authors.
 |[iFrame](https://github.com/desertblade/iFrame) |desertblade |A simple way to add an iFrame of any web content to your MagicMirror. Seem to be abandoned.|
 |[internet-monitor](https://github.com/ronny3050/internet-monitor) |ronny3050 |Display internet statistics such as strength and speed information.|
 |[MMM-Advent](https://github.com/Jopyth/MMM-Advent) |Jopyth |Display a candle burning down towards a specific date (e.g. an advent candle).|
+|[MMM-AfterShip](https://github.com/mykle1/MMM-AfterShip) |Mykle1 |Track all your deliveries in one module. Supports 428 couriers worldwide!|
 |[MMM-AlarmClock](https://github.com/fewieden/MMM-AlarmClock ) |fewieden |Alarm Clock Module for MagicMirror2. (touch and non-touch)|
 |[MMM-Alexa](https://github.com/sakirtemel/MMM-alexa) |sakirtemel |Amazon Alexa integration with using Javascript only.|
 |[MMM-awesome-alexa](https://github.com/dolanmiu/MMM-awesome-alexa) |dolanmiu |Easy, hands free Amazon Alexa integration; activated, simply by saying "Alexa".|
