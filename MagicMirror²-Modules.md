@@ -213,7 +213,7 @@ The following modules are created by their respective authors.
 |[MMM-NoteTaker](https://github.com/joanaz/MMM-NoteTaker) |joanaz |Display your notes stored by Alexa skill [Note Taker](https://github.com/joanaz/AS-NoteTaker).|
 |[MMM-openhabfloorplan](https://github.com/paphko/mmm-openhabfloorplan) |paphko |Show lights and window states on a floorplan of an openhab server.|
 |[MMM-OpenTherm](https://github.com/RedNax67/MMM-OpenTherm) |RedNax67 |Display information from your OpenTherm gateway.|
-|[MMM-pages](https://github.com/edward-shen/MMM-page-indicator) |edward-shen |A module that allows you to rotate out pages of modules!|
+|[MMM-pages](https://github.com/edward-shen/MMM-pages) |edward-shen |A module that allows you to rotate out pages of modules!|
 |[MMM-pihole-stats](https://github.com/sheyabernstein/MMM-pihole-stats) |SheyaBernstein |Display stats from Pi-Hole DNS ad blocking.|
 |[MMM-Ping](https://github.com/CFenner/MagicMirror-Ping-Module) |CFenner |Display the mirrors connection status.|
 |[MMM-ping](https://github.com/fewieden/MMM-ping) |fewieden |Display status from website/ip's.|
