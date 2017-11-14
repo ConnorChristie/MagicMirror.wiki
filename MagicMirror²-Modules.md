@@ -200,6 +200,7 @@ The following modules are created by their respective authors.
 |[MMM-IPCam](https://github.com/RedNax67/MMM-IPCam) |RedNax67 |Display ipcam feed on MagicMirror.|
 |[MMM-ip](https://github.com/fewieden/MMM-ip) |fewieden |Display IPv4/IPv6 Network Address.|
 |[MMM-ISY](https://github.com/shbatm/MMM-ISY) |shbatm |Display status of lights and variables on a floor plan connected to an ISY-994i Device.|
+|[MMM-Jeedom](https://github.com/prysme01/MMM-Jeedom) |prysme| Display values from Home automation software [JEEDOM](https://www.jeedom.com).|
 |[MMM-json-feed](https://github.com/amcolash/MMM-json-feed) |amcolash |Display data from any JSON source.|
 |[MMM-JSONStatusChecker](https://github.com/shbatm/MMM-JSONStatusChecker) |shbatm |Display a True/False status from any JSON source (e.g. VPN Connected/Disconnected).|
 |[MMM-KeyBindings](https://github.com/shbatm/MMM-KeyBindings) |shbatm |A module for getting bluetooth remote control and keyboard inputs|
