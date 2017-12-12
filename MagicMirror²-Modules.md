@@ -111,6 +111,7 @@ The following modules are created by their respective authors.
 |[MMM-PublicTransportBerlin](https://github.com/deg0nz/MMM-PublicTransportBerlin) |deg0nz |Display departures for public transport in Berlin and Brandenburg (Covers VBB Area).|
 |[MMM-PublicTransportDB](https://github.com/olexs/MMM-PublicTransportDB) |olexs |Display departures for public transport in Germany using db-hafas data (Deutsche Bahn). Includes most local networks with buses, trams etc., however will less details than other modules that use local network APIs directly (e.g. RMV has no real-time delay data, only scheduled departures).|
 |[MMM-PublicTransportVVO](https://github.com/ChristianGeie/MMM-PublicTransportVVO) |ChristianGeie |Display live departures from public passenger transport service of the 'Verkehrsverbund Oberelbe' (VVO).|
+|[MMM-ResRobot](https://github.com/Alvinger/MMM-ResRobot) |Alvinger |Public transport information for Sweden.|
 |[MMM-RNV](https://github.com/yawnsde/MMM-RNV) |yawns |Monitor a given station in the RNV traffic network|
 |[MMM-Ruter](https://github.com/CatoAntonsen/MMM-Ruter) |CatoAntonsen |Display public transport information for Oslo and Akershus in Norway|
 |[MMM-Skyss](https://github.com/PabloDons/MMM-Skyss) |PabloDons |Based on MMM-Ruter, but for the municipality of Hordaland in Norway|
