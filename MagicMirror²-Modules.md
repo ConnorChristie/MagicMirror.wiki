@@ -161,6 +161,7 @@ The following modules are created by their respective authors.
 |[MMM-MyWeather](https://github.com/jclarke0000/MMM-MyWeather) |Jeff Clarke |Fork of MMM-WunderGround, with a few more display options and slightly different formatting.|
 |[MMM-Netatmo](https://github.com/CFenner/MMM-Netatmo) |CFenner |Display your Netatmo in/outdoor weather station data on your MagicMirror.|
 |[MMM-PilotWX](https://github.com/mykle1/MMM-PilotWX) |Mykle1 |Static or Rotating Weather for Pilots. International ICAO's|
+|[MMM-RainFc](https://github.com/73cirdan/MMM-rainfc) |cirdan |2 hour Dutch rain forecast graph based on Buienradar|
 |[MMM-SmokedMirror](https://github.com/Santanachia/MMM-SmokedMirror) |Santanachia |Air pollution in Polish cities.|
 |[MMM-Vindsiden](https://github.com/erikmohn/MMM-Vindsiden) |erikmohn |Display weather data from weather stations available at vindsiden.no(Norway)...|
 |[MMM-weatherchart](https://github.com/paphko/mmm-weatherchart) |paphko |Display a weather diagram provided by yr.no.|
