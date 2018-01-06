@@ -91,7 +91,7 @@ Reboot your PI
 sudo reboot
 ```
 
-**For RPi 3 (Raspbian Stitch)**
+**For RPi 3 (Raspbian Stretch)**
 
 We no longer have any default entries in */etc/network/interfaces*, 
 instead we make a plugin to the (service) startup script. 
