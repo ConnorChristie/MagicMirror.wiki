@@ -70,6 +70,8 @@ The following modules are created by their respective authors:
 
 - **[DailyXKCD by Blastitt](https://github.com/Blastitt/DailyXKCD)** <br> Displays the daily XKCD web comic.
 
+- **[MMM-DublinRTPI](https://github.com/galaktor/MMM-DublinRTPI) by [galaktor](https://github.com/galaktor)** <br> Customisable real-time stop data for Dublin Bus, Luas and IrishRail stops.
+
 - **[MMM-DWD-WarnWeather by LukeSkywalker92](https://github.com/LukeSkywalker92/MMM-DWD-WarnWeather)** <br> Displays weather warnings for Germany.
 
 - **[email-mirror by ronny3050](https://github.com/ronny3050/email-mirror)** <br> Display incoming emails.
