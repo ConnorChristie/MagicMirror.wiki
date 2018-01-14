@@ -94,6 +94,7 @@ The following modules are created by their respective authors.
 |[MMM-RandomQuranAyah](https://github.com/slametps/MMM-RandomQuranAyah) |Slamet PS |Display ayah/verse of Qur'an randomly.|
 |[MMM-PrayerTime](https://github.com/slametps/MMM-PrayerTime) |Slamet PS |Displays moslem praying time with Adhan recital.|
 |[MMM-shabbat](https://github.com/sheyabernstein/MMM-shabbat) |SheyaBernstein |Display shabbat times for the current week and optionally hide all modules.|
+|[MMM-GoogleFit](https://github.com/amcolash/MMM-GoogleFit) |amcolash |Display google fit daily step count and weights.|
 
 ### Transport / Travel
 
