@@ -314,6 +314,7 @@ The following modules are created by their respective authors.
 |[MMM-Formula1](https://github.com/ianperrin/MMM-Formula1) |ian |A module that displays the driver standings from the current Formula 1 season.|
 |[MMM-Fortune](https://github.com/mykle1/MMM-Fortune) |Mykle1 |A fortune cookie for your MagicMirror.|
 |[MMM-Globe](https://github.com/LukeSkywalker92/MMM-Globe) |LukeSkywalker92 |Displays live image of our planet.|
+|[Hello-Lucy](https://github.com/mykle1/Hello-Lucy) |Mykle1 |MMM-voice enhancement. Using voice commands, hide or show individual modules, all modules, or pages of modules|
 |[MMM-History](https://github.com/cowboysdude/MMM-History) |Cowboysdude |Displays History that happened on today's date.|
 |[MMM-horoscope](https://github.com/morozgrafix/MMM-horoscope) |MMM-horoscope |Displays Daily Horoscope.|
 |[MMM-ImageSlideshow](https://github.com/AdamMoses-GitHub/MMM-ImageSlideshow) |AdamMoses-GitHub |Displays images one-at-a-time from local folders.|
