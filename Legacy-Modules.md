@@ -1,6 +1,6 @@
 This is a list of 3rd party modules pertaining to the first version of MagicMirror.
 
-## 3rd party modules:
+## 3rd party modules
 The following modules are created by their respective authors:
 
 - **[MMM-Advent by Jopyth](https://github.com/Jopyth/MMM-Advent)** <br> Display a candle burning down towards a specific date (e.g. an advent candle).

@@ -16,7 +16,7 @@ Therefore, **we highly recommend you to include the following information in you
 Surely this also help you get better recognition and feedback for your work. 
 
 
-## 3rd party modules:
+## 3rd party modules
 The following modules are created by their respective authors. 
 
 ### Development / Core MagicMirror
