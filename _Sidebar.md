@@ -1,5 +1,6 @@
 * [**Home**](home)
 * [**3rd Party Modules**](3rd-party-modules)
+* [**Legacy 3rd Party Modules**](legacy-3rd-party-modules)
 * Configuration
     * [**Configuring the Raspberry Pi**](configuring-the-raspberry-pi)
     * [**Auto Starting MagicMirror**](3rd-party-modules)
