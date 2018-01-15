@@ -4,4 +4,4 @@
 * [**Auto Starting MagicMirror**](3rd-party-modules)
 * [**Jessie Lite Installation Guide**](jessie-lite-installation-guide)
 * [**Office 365 Calendar Support**](office-365-calendar-support)
-* [**Faq**](faq)
+* [**FAQ**](faq)
